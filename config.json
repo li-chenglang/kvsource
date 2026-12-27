@@ -85,6 +85,36 @@
       "inspectIpa": true,
       "versionSource": "auto",
       "maxVersions": 5
+    },
+    {
+      "enabled": true,
+      "repo": "copymuse/iReloc",
+      "name": "iReloc",
+      "developerName": "copymuse",
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "localizedDescription": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "iconURL": "",
+      "tintColor": "0A84FF",
+      "assetRegex": "iReloc-.*\\.ipa$",
+      "includePrereleases": false,
+      "inspectIpa": true,
+      "versionSource": "auto",
+      "maxVersions": 5
+    },
+    {
+      "enabled": true,
+      "repo": "OpenMinis/OpenMinis",
+      "name": "OpenMinis",
+      "developerName": "OpenMinis",
+      "subtitle": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
+      "localizedDescription": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
+      "iconURL": "",
+      "tintColor": "0A84FF",
+      "assetRegex": "Minis-.*-30-group-jit\\.ipa$",
+      "includePrereleases": false,
+      "inspectIpa": true,
+      "versionSource": "auto",
+      "maxVersions": 5
     }
   ],
   "upstreamSources": [],
