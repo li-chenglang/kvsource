@@ -418,6 +418,16 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\n\n## New\n\n- **Delete from Photos (#149):** when you delete photos or videos in `DCIM`, you can now choose **Delete from Photos**. It deletes them through the Photos library, so no thumbnail stays behind.\n  - iOS asks for access to your photos the first time and confirms each delete.\n  - The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.\n  - With iCloud Photos, it is deleted on all your devices.\n\n## Improved\n\n- **Photo and music folders (#147):** WQ Files no longer deletes any folder inside `DCIM`, `PhotoData` or `iTunes_Control` in `/private/var/mobile/Media`, such as `100APPLE` or `Ringtones`. Before, only these three folders themselves were protected....",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123,
+          "buildVersion": "163",
+          "minOSVersion": "15.0",
+          "sha256": "b3c331800829c81fc09d4e453878c91ff2ed198006dc55b06fa91b532cb87d37"
+        },
+        {
           "version": "0.9.93",
           "date": "2026-12-25T22:20:46Z",
           "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\n## New\n\n- **Line numbers (#148):** the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- **New File (#148):** a folder's ••• menu now has **New File** next to **New Folder**. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\n## Improved\n\n- **hotd0g without choosing a folder:** on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_que...",
@@ -456,30 +466,21 @@
           "buildVersion": "144",
           "minOSVersion": "15.0",
           "sha256": "b7ea6801a788bc3c912b222abfe83194766fa65a2137135dfda799ed5993e386"
-        },
-        {
-          "version": "0.9.80",
-          "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each...",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
-          "buildVersion": "143",
-          "minOSVersion": "15.0",
-          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff"
         }
       ],
       "tintColor": "0A84FF",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+          "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share.",
+          "NSPhotoLibraryUsageDescription": "WQ Files needs this to delete photos and videos from Photos when you choose Delete from Photos."
         }
       },
-      "version": "0.9.93",
-      "versionDate": "2026-12-25T22:20:46Z",
-      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\n## New\n\n- **Line numbers (#148):** the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- **New File (#148):** a folder's ••• menu now has **New File** next to **New Folder**. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\n## Improved\n\n- **hotd0g without choosing a folder:** on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_que...",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-      "size": 4409193
+      "version": "0.9.94",
+      "versionDate": "2026-12-27T15:44:10Z",
+      "versionDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\n\n## New\n\n- **Delete from Photos (#149):** when you delete photos or videos in `DCIM`, you can now choose **Delete from Photos**. It deletes them through the Photos library, so no thumbnail stays behind.\n  - iOS asks for access to your photos the first time and confirms each delete.\n  - The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.\n  - With iCloud Photos, it is deleted on all your devices.\n\n## Improved\n\n- **Photo and music folders (#147):** WQ Files no longer deletes any folder inside `DCIM`, `PhotoData` or `iTunes_Control` in `/private/var/mobile/Media`, such as `100APPLE` or `Ringtones`. Before, only these three folders themselves were protected....",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "size": 4429123
     },
     {
       "name": "ipadn",
@@ -554,6 +555,288 @@
       "versionDescription": "## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码...",
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
       "size": 49971723
+    },
+    {
+      "name": "BiliBiliMApp",
+      "bundleIdentifier": "tv.danmaku.bilianime",
+      "developerName": "TouchFriend",
+      "subtitle": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "localizedDescription": "一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/tv.danmaku.bilianime.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "8.89.0",
+          "date": "2026-11-19T07:47:01Z",
+          "localizedDescription": "[3.2.0]\n功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+          "size": 283797631,
+          "buildVersion": "88900100",
+          "marketingVersion": "8.89.0 (3.2.0)",
+          "minOSVersion": "13.0",
+          "sha256": "9e69852d4850b355e63eedd6bc30a43ed57c990f5ec3ecfab22f12a6889e52c3"
+        },
+        {
+          "version": "8.89.0",
+          "date": "2026-07-04T02:20:52Z",
+          "localizedDescription": "[3.1.0]\n### 功能\n\n- 移除[详情页-评论-大家都在搜]\n- 移除直播-直播带货\n- 移除动态-你可能感兴趣的UP主\n- 移除动态广告\n- 移除直播-顶部吊坠\n- 移除竖屏模式的流量广告\n- 移除竖屏模式的购物车广告，比如视频同款 立即购买\n- 可选关闭「底部栏-关注」\n- 启动页适配夜间模式\n\n### 修复\n\n- 修复无根包无法安装问题",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.1.0/BiliBiliMApp_8.89.0.v3.1.0.ipa",
+          "size": 283757776,
+          "buildVersion": "88900100-3.1.0",
+          "marketingVersion": "8.89.0 (3.1.0)",
+          "minOSVersion": "13.0",
+          "sha256": "a52531ab3b5f441a54051b18cf59446ded3d06d98c2345c9c9dc4dd54c2f142c"
+        },
+        {
+          "version": "8.89.0",
+          "date": "2026-05-31T05:46:55Z",
+          "localizedDescription": "[3.0.0]\n功能:\n- 适配8.89.0版本\n- 移除视频全屏播放完毕-推荐列表的广告\n- 移除iPad的推荐列表广告\n- 移除直播的顶部吊坠\n- 移除iPad的[首页-推荐]的banner",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.0.0/BiliBiliMApp_8.89.0.v3.0.0.ipa",
+          "size": 283587599,
+          "buildVersion": "88900100-3.0.0",
+          "marketingVersion": "8.89.0 (3.0.0)",
+          "minOSVersion": "13.0",
+          "sha256": "176df2c7ab08ea33d1280e86f06aeb85e8be840cda50d5eb8853e321c15bc82d"
+        },
+        {
+          "version": "8.76.0",
+          "date": "2026-05-17T01:29:41Z",
+          "localizedDescription": "[2.7.0]\n功能:\n- 分享视频\n- 「首页-推荐」的竖屏视频正常播放\n- 移除[详情页-视频提及的广告]",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/2.7.0/BiliBiliMApp_8.76.0.v2.7.0.ipa",
+          "size": 267266314,
+          "buildVersion": "87600100",
+          "marketingVersion": "8.76.0 (2.7.0)",
+          "minOSVersion": "13.0",
+          "sha256": "3e04f2b9093412dc33e25f06579234e542536fa0c41d9e16468027894d8f01f5"
+        },
+        {
+          "version": "8.76.0",
+          "date": "2026-03-08T15:52:31Z",
+          "localizedDescription": "[2.6.1]\n更新：\n- 自动领取大会员福利（领取大会员优惠券、领取每日经验、领取每日视频分享经验）\n- 启动页适配夜间模式（安装 ipa 才有）\n- 移除运营主题",
+          "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/2.6.1/BiliBiliMApp_8.76.0.v2.6.1.ipa",
+          "size": 261245615,
+          "buildVersion": "87600100-2.6.1",
+          "marketingVersion": "8.76.0 (2.6.1)",
+          "minOSVersion": "13.0",
+          "sha256": "4ec45d92607ac08eb82ce5a84066096f5bebac7a00fff3342fa385c845242922"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+          "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+          "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+          "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+          "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+          "NSCameraUsageDescription": "NSCameraUsageDescription",
+          "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+          "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+          "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+          "NSMotionUsageDescription": "NSMotionUsageDescription",
+          "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+          "NSSiriUsageDescription": "NSSiriUsageDescription",
+          "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+        }
+      },
+      "version": "8.89.0",
+      "versionDate": "2026-11-19T07:47:01Z",
+      "versionDescription": "[3.2.0]\n功能\n- 重构插件设置页面，从b站设置页面右上角的「插件」按钮进入\n- 增加搜索选项\n- 增加直播间观看人数选项\n- 增加直播收入面板选项\n- 增加[首页-标签]选项\n- 移除[我的-联系客服]\n- 移除[搜索-热搜]\n- 移除[直播-运营添加的广告，比如仰望汽车直播]\n- 移除[首页-推荐-图文]\n- 移除[首页-推荐-漫画卡片]",
+      "downloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+      "size": 283797631
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "Plug-in media player",
+      "localizedDescription": "Plug-in media player",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.hghub.player.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.0.11",
+          "date": "2026-12-14T10:22:32Z",
+          "localizedDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+          "size": 5922618,
+          "buildVersion": "0.0.11",
+          "minOSVersion": "15.0",
+          "sha256": "ea0322e733f0a71e8fb9082a1b712b1bd4397c9435eab8e93c42df99cee78181"
+        },
+        {
+          "version": "0.0.10",
+          "date": "2026-12-13T02:33:10Z",
+          "localizedDescription": "**Android 重发（2026-12-13）** 三个 APK 已更新至 [7eb7be5](https://github.com/Minireel/HGhub/commit/7eb7be5476f9605ad6e433bc510acb092685349e)。进入播放页即隐藏状态栏和导航栏，无需点击全屏按钮。已安装旧版 v0.0.10 的用户请重新下载对应架构的 APK 覆盖安装。其他平台和源码标签保持不变。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* fix(plugins): storeMetadata 写入不取消同键在途刷新并补充单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/149\n* fix(app): 输入法组字期间忽略全局快捷键 by @zpf2234 in https://github.com/Minireel/HGhub/pull/150\n* refactor(plugins): 抽取插件排序纯函数并补充键盘与拖动排序单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/151\n* fix(library): 过滤标准模式下隐藏的成人条目计数与空状态 by @zpf2234 in https://github.com/Minireel/HGhub/pull/152\n* fix(desktop): 修复标题栏异步卸载时的 onResized 监听泄漏 by @zpf2234 in https://github.com/Minireel/HGhub/pull/153\n* fix(plugins): 订阅刷新预选更新时改用 SemVer 版本比较 by @zpf2234 in https://github.com/Minireel/HGhub/pull/154\n* feat(ios): 支持原生强制横屏全屏、隐藏状态栏及左上角退出全屏按钮 by @jarry126 in https://github.com/Minireel/HGhub/pull/148\n* fix(mobile): 横滑定位改用固定秒数并补齐拖动反馈 by @FatBrother1 in https://github.com/Minireel/HGhub/pull/157\n\n## New Contributors\n* @jarry126 made their first contribution in https://github.com/Minireel/HGhub/pull/148\n* @FatBrot...",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
+          "size": 5920154,
+          "buildVersion": "0.0.10",
+          "minOSVersion": "15.0",
+          "sha256": "ae80d4c0ec1a27e4aa501ffa20da343290868bcbc3d888873316ce6593bd17bd"
+        },
+        {
+          "version": "0.0.9",
+          "date": "2026-12-11T03:16:54Z",
+          "localizedDescription": "# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_ios.ipa",
+          "size": 5917863,
+          "buildVersion": "0.0.9",
+          "minOSVersion": "15.0",
+          "sha256": "877b1964ce982c74d229c0181e130b149988114d1aa5ac26ee9cd921d1c6adea"
+        },
+        {
+          "version": "0.0.8",
+          "date": "2026-12-09T08:28:26Z",
+          "localizedDescription": "# HGhub v0.0.8\n\n本次更新带来跟随系统的深浅色外观、更快的冷启动、移动端底栏开关，并集中修复了播放填充、搜索封面、评论分页与聚合搜索提示的问题；安卓端系统栏留白也已适配。\n\n## 新增与调整\n\n- **外观跟随系统**：设置中的「深色外观」开关改为「外观」下拉，可选「跟随系统 / 浅色 / 深色」，默认跟随系统，随系统深浅色实时切换（#121，感谢 @Rensr0）。\n- **冷启动更快**：插件并行初始化限制并发（最多同时 4 个），首页片源列表增加本地缓存，插件更新检查不再重复拉取列表（#121，感谢 @Rensr0）。\n- **移动端底栏**：新增「底部导航显示图标」开关（仅手机设置可见，默认关闭仅显示文字），底栏高度随开关联动；预览底栏改为半透明（#121，感谢 @Rensr0）。\n- **播放填充可切换**：全屏控制栏的「放大铺满 / 完整适应」胶囊对横屏视频同样可用；横屏与竖屏视频的适应方式都按片源记忆，换集后回到默认的完整适应（#117，感谢 @CryptographyBloke）。\n- **首页读取片源失败可重试**：读取超时（20 秒）或失败时显示「读取片源失败」与「重试读取片源」，不再一直停在「正在加载…」。\n\n## 修复\n\n- 移动端竖屏视频在竖屏视口下默认铺满，起播不再先按封面完整显示再跳成铺满（#74、#115、#117）。\n- 评论分页游标回环时结束并给出提示，不再静默消失（#118，感谢 @CryptographyBloke）。\n- 搜索结果封面加载失败时显示标题占位；标题按字符截取，emoji 开头的标题不再出现半个字符；同一地址失败后自动重试一次（#119，感谢 @CryptographyBloke），卡片与片库的同类标题截取一并修正。\n- 聚合搜索把「来源失败」与「翻页失败」分开计数并一次性播报，修复同一失败被重复提示（#116，感谢 @usfese）。\n- 安卓底部导航与系统三键栏重叠：按系统栏、刘海与手势区高度留白（#108，感谢 @hujingnb）。\n- HPP：`url` 的 `search` / `hash` 遵循 WHATWG 语义——赋值时只去掉一个前导 `?` / `#`，空查询串与空片段读取为空字符串（#110，感谢 @Sinfinal）；`TextDecoder` 与 `hg.codec.decodeText` 只在 UTF-8 下去除 BOM，其余字符集不再误判（#111，感谢 @Sinfinal）。\n\n## 验证范围\n\n- 自动化验证在 Linux 构建机上完成：`tsc` 两项、`vite build`、HPP `cargo test`、`--browsing`、`--experience` 全部通过。\n- `--frontend`、`--social` 两个脚本在本次基线上仍因环境问题失败（收藏按钮等待超时、分类页视频数量断言），与上一版基线同因，因此 #118 / #119 新增的断言未被执行，这两处只做了代码核对。\n- Windows、Android 实机未在本轮逐项验收；iOS、macOS 安装包仍未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：...",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.8/HGhub_0.0.8_ios.ipa",
+          "size": 5576478,
+          "buildVersion": "0.0.8",
+          "minOSVersion": "15.0",
+          "sha256": "35f020b7d8d7da9ddf370d1e9ff0c88cf6dff0f700c7c6183b6ede6dcbfca1b6"
+        },
+        {
+          "version": "0.0.7",
+          "date": "2026-12-06T11:57:22Z",
+          "localizedDescription": "# HGhub v0.0.7\n\n本次更新加入内容源标签，让分类浏览和首页选源更方便；同时修复插件排序、分集名称显示及 Linux AppImage 播放组件缺失问题。\n\n## 新增与调整\n\n- **内容源标签**：在插件中心新建、重命名、删除标签，并为内容源添加或移除标签。分类页可按标签筛选来源，也可直接为当前来源设置标签；保留现有底栏和侧栏导航，不增加独立标签页。感谢 @hujingnb 的贡献（#109）。\n- **首页按标签快速选源**：在首页播放片源设置中，按标签选中当前可播放的来源，再手动调整。保存的是具体来源，后续修改标签不会自动改变首页播放范围。\n- **内容范围**：原“显示成人内容”调整为“内容范围”，提供“标准 / 完整”两个选项，保留已有选择。\n\n## 修复\n\n- 修复插件中心鼠标按住排序手柄后立即移动无法排序的问题；触屏保留长按拖动（#106，感谢 @hujingnb）。\n- Linux AppImage 打包 GStreamer 播放组件和扫描器，修复缺少媒体组件导致无法起播的问题（#107，感谢 @hujingnb）。\n- 选集按钮与播放标题优先显示插件提供的分集标签，改善特别篇等非纯数字分集的展示（#103）。\n- HPP：重复响应头按协议使用 `, ` 合并（#96，感谢 @divya0795）；`hexDecode` 拒绝带正负号的非法十六进制输入（#101）；`TextDecoder.decode` 正确处理视图的偏移和长度（#102，感谢 @nmnhut0208）。\n\n## 验证范围\n\n- 本次内容范围调整与新增标签功能已由维护者在 Windows 开发版中体验验收。\n- 贡献者报告 Linux 标签、分类浏览和首页偏好回归通过，AppImage 实际播放通过；移动端标签界面验证为浏览器视口模拟。\n- iOS、macOS 安装包尚未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.6...v0.0.7",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.7/HGhub_0.0.7_ios.ipa",
+          "size": 5569561,
+          "buildVersion": "0.0.7",
+          "minOSVersion": "15.0",
+          "sha256": "16083b490bc4e323fdf8d9f53a965f6ad588318c208141b69600395bf826af5f"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.11",
+      "versionDate": "2026-12-14T10:22:32Z",
+      "versionDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
+      "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+      "size": 5922618
+    },
+    {
+      "name": "javdb",
+      "bundleIdentifier": "com.javdb6.com",
+      "developerName": "bdvajstudio",
+      "subtitle": "javdb official app",
+      "localizedDescription": "javdb official app",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.javdb6.com.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.9.46",
+          "date": "2026-12-22T11:09:02Z",
+          "localizedDescription": "1. 圖片線路切換與加載失敗提示：網絡設置新增「圖片線路」切換選項（支持國際 CDN）\n2. 影評分享卡片支持使用原標題\n3. 「最近瀏覽」、「想看／看過」、收藏的演員／片商／系列／導演／番號、關注標籤、離線下載全面支持多選與批量刪除\n4. 影片详情頁磁力列表新增「全部／磁力／ED2K」類型篩選與排序菜單（記住排序偏好）\n5. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+          "size": 14724142,
+          "buildVersion": "1.9.46",
+          "minOSVersion": "15.0",
+          "sha256": "93c48eed69730ac4917f5ecaabcd50c40a222296cecc03495b537e7bb67eae20"
+        },
+        {
+          "version": "1.9.44",
+          "date": "2026-12-10T01:11:41Z",
+          "localizedDescription": "1. 影片分享卡片：影片詳情頁右上選單可生成影片卡片，多款模板可選，一鍵保存到相冊\n2. 短評卡片：各短評列表都能把短評生成卡片保存分享\n3. 清單詳情頁支援「批量移除」影片\n4. 近期瀏覽支援多選移除\n5. 磁鏈列表新增排序（日期、文件大小、文件數），會記住上次的選擇\n6. 找磁鏈結果選單新增「使用Pikpak打開」\n7. 影片標題後的「[翻譯]」回來了，可在「我的」設定裡選擇 Bing、Google 或百度翻譯；長按標題可整段選取\n8. 啟動公告可選「30 天內不再提醒」，首頁新增「公告」按鈕，更新提示中也能查看公告取得最新網址\n9. 關於頁顯示其他可用網址\n10. 看短評分頁內容優化\n11. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa",
+          "size": 14682731,
+          "buildVersion": "1.9.44",
+          "minOSVersion": "15.0",
+          "sha256": "8634d5882aff97a8e5992d3f4b774dc10c4868adf80a66306669ff182a0844e8"
+        },
+        {
+          "version": "1.9.43",
+          "date": "2026-12-01T05:10:57Z",
+          "localizedDescription": "- 影片封面增加破解可播放標籤\n- 「最新」頁在「全部」和「有碼」分類下，篩選列新增「LTX磁鏈」和「LTX可播放」\n- 類別篩選新增「可播放(破解)」\n- 修正 1.9.42 長按輸入框時整個畫面變空白、沒辦法貼上的問題。\n- 修正部分舊機型影片離線下載後合併失敗、或合併後聲音中斷的問題（Android）。\n- 修正部分 Android 10 機型（如 Redmi 聯發科機種）影片完全無法播放的問題。\n- 修正 iPhone 橫向全螢幕播放時，底部控制列離邊緣太遠、進度條下方露出一條沒變暗的畫面的問題。\n- 其他優化和修正。\n\n⚠️ Android 版系統要求： Android 12+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝。",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.43/jdb_official_v1.9.43.7.ipa",
+          "size": 14525898,
+          "buildVersion": "1.9.43",
+          "minOSVersion": "15.0",
+          "sha256": "4e97a28b3a90476159453f900830ecbe4726223c112c5f62c930fa07ece0adfd"
+        },
+        {
+          "version": "1.9.42",
+          "date": "2026-11-29T01:54:45Z",
+          "localizedDescription": "- 支持 Android 10 和 11\n- 「看短評」页恢复「上周热评」「上月热评」\n- 优化界面表现\n- 修复部分片源离线下载合并失败的问题。\n- 修复Android 指纹解锁问题。\n\n⚠️ Android 版系統要求 Android 10+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.42/jdb_official_v1.9.42.8.ipa",
+          "size": 14526645,
+          "buildVersion": "1.9.42",
+          "minOSVersion": "15.0",
+          "sha256": "eff0b41bf4fd3b145a90fdd18b0b37edd86cd6e8d129f3b92f993194d630e5db"
+        },
+        {
+          "version": "1.9.41",
+          "date": "2026-11-21T11:48:21Z",
+          "localizedDescription": "- 修正離線下載閃退問題\n- 離線影片支援系統分享\n- 匯出的影片檔名改為「番號_下載完成日期」，方便辨認與整理\n\n⚠️ Android 版系統要求 Android 12+\n⚠️ iOS 版系統要求 iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝",
+          "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.41/jdb_official_v1.9.41.1.ipa",
+          "size": 14394317,
+          "buildVersion": "1.9.41",
+          "minOSVersion": "15.0",
+          "sha256": "b51e69d952035a7277f6638c570c1ea5edd055b11557ea3fc6fcec84886ef7ff"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+          "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+          "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+          "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+        }
+      },
+      "version": "1.9.46",
+      "versionDate": "2026-12-22T11:09:02Z",
+      "versionDescription": "1. 圖片線路切換與加載失敗提示：網絡設置新增「圖片線路」切換選項（支持國際 CDN）\n2. 影評分享卡片支持使用原標題\n3. 「最近瀏覽」、「想看／看過」、收藏的演員／片商／系列／導演／番號、關注標籤、離線下載全面支持多選與批量刪除\n4. 影片详情頁磁力列表新增「全部／磁力／ED2K」類型篩選與排序菜單（記住排序偏好）\n5. 其他優化和BUG修復\n\n⚠️ Android 版系統要求： Android 10+\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+      "downloadURL": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+      "size": 14724142
+    },
+    {
+      "name": "WeBox-for-IOS",
+      "bundleIdentifier": "com.zhangx16.WeBox",
+      "developerName": "zhangx16",
+      "subtitle": "GitHub release from zhangx16/WeBox-for-IOS",
+      "localizedDescription": "GitHub release from zhangx16/WeBox-for-IOS",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.zhangx16.WeBox.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-11-10T04:24:20Z",
+          "localizedDescription": "WeBox for iOS 0.2.0：重做界面，并补齐首版缺失的内容源运行能力。\n\n### 本次更新\n\n- 新发现页、来源切换、继续观看、跨源搜索、显式配置入口和系统深浅色。\n- 适配用户提供的 4K影视、瓜子、磁力熊脚本；无需修改 JS 即可导入。\n- 新增独立 JS/WebAssembly Worker、RSA、AES-GCM 和 binary 缓冲接口。\n- 新增内存 HLS、媒体请求/响应处理代理，以及完整分片请求头转发。\n- 新增 mpv 多格式引擎，可在播放器和默认设置中与 iOS 原生引擎切换。\n- 新增前台 HLS 离线包及本地代理播放、REXENC v2 原协议认证取钥、来源订阅、M3U、AppleCMS JSON/XML、Android 备份导入、TMDB 配置。\n\n下载 `WeBox-0.2.0-unsigned.ipa`，使用自己的证书或侧载工具签名后安装。要求 iOS 17+；这是未签名预览版。\n\n### 验证与兼容边界\n\n提供的三个源已完成真实目录/选集/播放线路探测，另有 iOS 模拟器回归测试。站点接口和授权可能变化；真实视频解码、mpv HDR、AirPlay 和画中画仍需真机验证。REXENC 取钥受原服务授权限制。下载目前为前台单任务，不含后台断点恢复队列。\n\n详见 [0.2 兼容说明](https://github.com/zhangx16/WeBox-for-IOS/blob/v0.2.0/docs/COMPATIBILITY-0.2.md)。\n\n### 构建证据\n\n- **24 项 iOS 模拟器测试全部通过**，包括三个实际脚本导入、4K 内置 WASM、RSA PKCS#8/SPKI、Worker 网络隔离与超时、内存 HLS/媒体转换、离线 HLS、本地播放代理、libmpv 核心初始化和原生 UI 渲染。\n- iPhone ARM64 archive 成功，版本 0.2.0（build 2）。\n- [成功的构建与测试](https://github.com/zhangx16/WeBox-for-IOS/actions/runs/42754913933)。\n- [原生界面截图](https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-home.png)。\n- IPA SHA-256：`0119eb352484608965139e1b626f42550b301028d084e41a2bc7885b1a479f1a`。\n\nMPVKit 固定来源：[mpvkit/MPVKit](https://github.com/mpvkit/MPVKit/tree/98c3453e252922e3136422da3fbb2e341ed9edc8)。应用源码随本 tag 提供，原运行库与第三方声明保留。附件包含 GPL 和 MPVKit LGPL 许可。",
+          "downloadURL": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa",
+          "size": 12920442,
+          "buildVersion": "2",
+          "minOSVersion": "17.0",
+          "sha256": "0119eb352484608965139e1b626f42550b301028d084e41a2bc7885b1a479f1a"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-10T03:34:15Z",
+          "localizedDescription": "WeBox for iOS 首版移植预览，支持 iPhone / iPad，最低 iOS 17。\n\n支持内容源导入、浏览、搜索、详情与选集、视频播放、收藏、观看历史、iOS 备份及 MP4/MOV/M4V 直链下载。\n\n### 下载与安装\n\n下载下方 `WeBox-0.1.0-unsigned.ipa`。此安装包未签名，需要使用自己的证书或侧载工具签名后安装，不能直接安装到普通 iPhone。\n\n首次运行可使用内置“公开示例”检查浏览、搜索和播放流程。\n\n### 构建验证\n\n- 10 项 iOS 模拟器集成测试全部通过。\n- iPhone ARM64 archive 成功，包内可执行文件与所需运行资源已检查。\n- 构建提交：`b73551b0582892d8d48990e38a9bfa28aaaa7289`。\n- [成功的 GitHub Actions 构建](https://github.com/zhangx16/WeBox-for-IOS/actions/runs/42749406581)。\n- SHA-256：`e1455facd12a3d80805d3a1c9a341d42bb86cdc5b32a421444ec73b4c3c3fb2a`。\n\n### 兼容范围\n\n当前为预览版，尚未移植 REXENC、mpv、内存 HLS、媒体处理器、binary、compute、RSA、原生 TMDB、订阅集合及 Android 备份。真机视频兼容性、AirPlay 和画中画仍需验证。\n\n完整说明见 [README](https://github.com/zhangx16/WeBox-for-IOS/blob/v0.1.0/README.md) 和 [移植范围](https://github.com/zhangx16/WeBox-for-IOS/blob/v0.1.0/docs/PORTING.md)。",
+          "downloadURL": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.1.0/WeBox-0.1.0-unsigned.ipa",
+          "size": 554577,
+          "buildVersion": "1",
+          "minOSVersion": "17.0",
+          "sha256": "e1455facd12a3d80805d3a1c9a341d42bb86cdc5b32a421444ec73b4c3c3fb2a"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "beta": true,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.0",
+      "versionDate": "2026-11-10T04:24:20Z",
+      "versionDescription": "WeBox for iOS 0.2.0：重做界面，并补齐首版缺失的内容源运行能力。\n\n### 本次更新\n\n- 新发现页、来源切换、继续观看、跨源搜索、显式配置入口和系统深浅色。\n- 适配用户提供的 4K影视、瓜子、磁力熊脚本；无需修改 JS 即可导入。\n- 新增独立 JS/WebAssembly Worker、RSA、AES-GCM 和 binary 缓冲接口。\n- 新增内存 HLS、媒体请求/响应处理代理，以及完整分片请求头转发。\n- 新增 mpv 多格式引擎，可在播放器和默认设置中与 iOS 原生引擎切换。\n- 新增前台 HLS 离线包及本地代理播放、REXENC v2 原协议认证取钥、来源订阅、M3U、AppleCMS JSON/XML、Android 备份导入、TMDB 配置。\n\n下载 `WeBox-0.2.0-unsigned.ipa`，使用自己的证书或侧载工具签名后安装。要求 iOS 17+；这是未签名预览版。\n\n### 验证与兼容边界\n\n提供的三个源已完成真实目录/选集/播放线路探测，另有 iOS 模拟器回归测试。站点接口和授权可能变化；真实视频解码、mpv HDR、AirPlay 和画中画仍需真机验证。REXENC 取钥受原服务授权限制。下载目前为前台单任务，不含后台断点恢复队列。\n\n详见 [0.2 兼容说明](https://github.com/zhangx16/WeBox-for-IOS/blob/v0.2.0/docs/COMPATIBILITY-0.2.md)。\n\n### 构建证据\n\n- **24 项 iOS 模拟器测试全部通过**，包括三个实际脚本导入、4K 内置 WASM、RSA PKCS#8/SPKI、Worker 网络隔离与超时、内存 HLS/媒体转换、离线 HLS、本地播放代理、libmpv 核心初始化和原生 UI 渲染。\n- iPhone ARM64 archive 成功，版本 0.2.0（build 2）。\n- [成功的构建与测试](https://github.com/zhangx16/WeBox-for-IOS/actions/runs/42754913933)。\n- [原生界面截图](https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-home.png)。\n- IPA SHA-256：`0119eb352484608965139e1b626f42550b301028d084e41a2bc7885b1a479f1a`。\n\nMPVKit 固定来源：[mpvkit/MPVKit](https://github.com/mpvkit/MPVKit/tree/98c3453e252922e3136422da3fbb2e341ed9edc8)。应用源码随本 tag 提供，原运行库与第三方声明保留。附件包含 GPL 和 MPVKit LGPL 许可。",
+      "downloadURL": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa",
+      "size": 12920442
     }
   ],
   "news": [],

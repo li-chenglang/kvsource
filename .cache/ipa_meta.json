@@ -43,8 +43,12 @@
     "wow.caicai.coda": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
     "com.ireloc.ios": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
     "com.openminis.app": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa",
-    "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-    "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa"
+    "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+    "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+    "tv.danmaku.bilianime": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
+    "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+    "com.javdb6.com": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+    "com.zhangx16.WeBox": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa"
   },
   "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa": {
     "bundle_identifier": "com.amgiapp.AmgiApp",
@@ -914,5 +918,366 @@
       "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
       "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
     }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.94",
+    "build_version": "163",
+    "min_os_version": "15.0",
+    "size": 4429123,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share.",
+      "NSPhotoLibraryUsageDescription": "WQ Files needs this to delete photos and videos from Photos when you choose Delete from Photos."
+    }
+  },
+  "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa": {
+    "bundle_identifier": "tv.danmaku.bilianime",
+    "name": "哔哩哔哩",
+    "version": "8.89.0",
+    "build_version": "88900100",
+    "min_os_version": "13.0",
+    "size": 283797631,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+      "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+      "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+      "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+      "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+      "NSCameraUsageDescription": "NSCameraUsageDescription",
+      "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+      "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+      "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+      "NSMotionUsageDescription": "NSMotionUsageDescription",
+      "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+      "NSSiriUsageDescription": "NSSiriUsageDescription",
+      "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+    }
+  },
+  "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.1.0/BiliBiliMApp_8.89.0.v3.1.0.ipa": {
+    "bundle_identifier": "tv.danmaku.bilianime",
+    "name": "哔哩哔哩",
+    "version": "8.89.0",
+    "build_version": "88900100",
+    "min_os_version": "13.0",
+    "size": 283757776,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+      "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+      "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+      "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+      "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+      "NSCameraUsageDescription": "NSCameraUsageDescription",
+      "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+      "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+      "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+      "NSMotionUsageDescription": "NSMotionUsageDescription",
+      "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+      "NSSiriUsageDescription": "NSSiriUsageDescription",
+      "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+    }
+  },
+  "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.0.0/BiliBiliMApp_8.89.0.v3.0.0.ipa": {
+    "bundle_identifier": "tv.danmaku.bilianime",
+    "name": "哔哩哔哩",
+    "version": "8.89.0",
+    "build_version": "88900100",
+    "min_os_version": "13.0",
+    "size": 283587599,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+      "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+      "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+      "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+      "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+      "NSCameraUsageDescription": "NSCameraUsageDescription",
+      "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+      "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+      "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+      "NSMotionUsageDescription": "NSMotionUsageDescription",
+      "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+      "NSSiriUsageDescription": "NSSiriUsageDescription",
+      "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+    }
+  },
+  "https://github.com/TouchFriend/BiliBiliMApp/releases/download/2.7.0/BiliBiliMApp_8.76.0.v2.7.0.ipa": {
+    "bundle_identifier": "tv.danmaku.bilianime",
+    "name": "哔哩哔哩",
+    "version": "8.76.0",
+    "build_version": "87600100",
+    "min_os_version": "13.0",
+    "size": 267266314,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+      "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+      "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+      "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+      "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+      "NSCameraUsageDescription": "NSCameraUsageDescription",
+      "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+      "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+      "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+      "NSMotionUsageDescription": "NSMotionUsageDescription",
+      "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+      "NSSiriUsageDescription": "NSSiriUsageDescription",
+      "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+    }
+  },
+  "https://github.com/TouchFriend/BiliBiliMApp/releases/download/2.6.1/BiliBiliMApp_8.76.0.v2.6.1.ipa": {
+    "bundle_identifier": "tv.danmaku.bilianime",
+    "name": "哔哩哔哩",
+    "version": "8.76.0",
+    "build_version": "87600100",
+    "min_os_version": "13.0",
+    "size": 261245615,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription",
+      "NSBluetoothAlwaysUsageDescription": "NSBluetoothAlwaysUsageDescription",
+      "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription",
+      "NSCalendarsFullAccessUsageDescription": "NSCalendarsFullAccessUsageDescription",
+      "NSCalendarsUsageDescription": "NSCalendarsUsageDescription",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "NSCalendarsWriteOnlyAccessUsageDescription",
+      "NSCameraUsageDescription": "NSCameraUsageDescription",
+      "NSFaceIDUsageDescription": "NSFaceIDUsageDescription",
+      "NSLocalNetworkUsageDescription": "NSLocalNetworkUsageDescription",
+      "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription",
+      "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription",
+      "NSMotionUsageDescription": "NSMotionUsageDescription",
+      "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription",
+      "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription",
+      "NSSiriUsageDescription": "NSSiriUsageDescription",
+      "NSUserTrackingUsageDescription": "NSUserTrackingUsageDescription"
+    }
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.11",
+    "build_version": "0.0.11",
+    "min_os_version": "15.0",
+    "size": 5922618,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.10",
+    "build_version": "0.0.10",
+    "min_os_version": "15.0",
+    "size": 5920154,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.9",
+    "build_version": "0.0.9",
+    "min_os_version": "15.0",
+    "size": 5917863,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.8/HGhub_0.0.8_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.8",
+    "build_version": "0.0.8",
+    "min_os_version": "15.0",
+    "size": 5576478,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.7/HGhub_0.0.7_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.7",
+    "build_version": "0.0.7",
+    "min_os_version": "15.0",
+    "size": 5569561,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.46",
+    "build_version": "1.9.46",
+    "min_os_version": "15.0",
+    "size": 14724142,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.44/jdb_official_v1.9.44.21.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.44",
+    "build_version": "1.9.44",
+    "min_os_version": "15.0",
+    "size": 14682731,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.43/jdb_official_v1.9.43.7.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.43",
+    "build_version": "1.9.43",
+    "min_os_version": "15.0",
+    "size": 14525898,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.42/jdb_official_v1.9.42.8.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.42",
+    "build_version": "1.9.42",
+    "min_os_version": "15.0",
+    "size": 14526645,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.41/jdb_official_v1.9.41.1.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.41",
+    "build_version": "1.9.41",
+    "min_os_version": "15.0",
+    "size": 14394317,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa": {
+    "bundle_identifier": "com.zhangx16.WeBox",
+    "name": "WeBox",
+    "version": "0.2.0",
+    "build_version": "2",
+    "min_os_version": "17.0",
+    "size": 12920442,
+    "icon_names": [
+      "WeBoxIcon"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.1.0/WeBox-0.1.0-unsigned.ipa": {
+    "bundle_identifier": "com.zhangx16.WeBox",
+    "name": "WeBox",
+    "version": "0.1.0",
+    "build_version": "1",
+    "min_os_version": "17.0",
+    "size": 554577,
+    "icon_names": [
+      "WeBoxIcon"
+    ],
+    "privacy": {}
   }
 }

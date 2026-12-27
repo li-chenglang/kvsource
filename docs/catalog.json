@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:30:52Z",
-  "appCount": 9,
+  "generatedAt": "2026-12-27T15:49:08Z",
+  "appCount": 13,
   "origins": {
     "com.example.piliplus": {
       "origin": "github",
@@ -55,6 +55,30 @@
       "repo": "mengangs/ipadn",
       "assetRegex": "iPadn-.*-unsigned\\.ipa$",
       "repoUrl": "https://github.com/mengangs/ipadn"
+    },
+    "tv.danmaku.bilianime": {
+      "origin": "github",
+      "repo": "TouchFriend/BiliBiliMApp",
+      "assetRegex": "BiliBiliMApp_.*\\..*\\.ipa$",
+      "repoUrl": "https://github.com/TouchFriend/BiliBiliMApp"
+    },
+    "com.hghub.player": {
+      "origin": "github",
+      "repo": "Minireel/HGhub",
+      "assetRegex": "HGhub_.*_ios\\.ipa$",
+      "repoUrl": "https://github.com/Minireel/HGhub"
+    },
+    "com.javdb6.com": {
+      "origin": "github",
+      "repo": "bdvajstudio/javdb",
+      "assetRegex": "jdb_official_.*\\.ipa$",
+      "repoUrl": "https://github.com/bdvajstudio/javdb"
+    },
+    "com.zhangx16.WeBox": {
+      "origin": "github",
+      "repo": "zhangx16/WeBox-for-IOS",
+      "assetRegex": "WeBox-.*-unsigned\\.ipa$",
+      "repoUrl": "https://github.com/zhangx16/WeBox-for-IOS"
     }
   },
   "warnings": []
