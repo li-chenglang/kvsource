@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:25:00Z",
-  "appCount": 5,
+  "generatedAt": "2026-12-27T15:28:00Z",
+  "appCount": 6,
   "origins": {
     "com.example.piliplus": {
       "origin": "github",
@@ -31,7 +31,15 @@
       "repo": "Wow-CaiCai/Coda",
       "assetRegex": "Coda-iOS-.*\\.ipa$",
       "repoUrl": "https://github.com/Wow-CaiCai/Coda"
+    },
+    "com.ireloc.ios": {
+      "origin": "github",
+      "repo": "copymuse/iReloc",
+      "assetRegex": "iReloc-.*\\.ipa$",
+      "repoUrl": "https://github.com/copymuse/iReloc"
     }
   },
-  "warnings": []
+  "warnings": [
+    "No matching .ipa release found for OpenMinis/OpenMinis (regex: Minis-.*-30-group-jit\\.ipa$)"
+  ]
 }

@@ -40,7 +40,8 @@
     "com.taoo.xiutu": "https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa",
     "com.huamurui.ZhihuMinusMinus": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
     "com.mengangs.Cloudn": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
-    "wow.caicai.coda": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa"
+    "wow.caicai.coda": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+    "com.ireloc.ios": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
   },
   "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa": {
     "bundle_identifier": "com.amgiapp.AmgiApp",
@@ -691,6 +692,23 @@
     ],
     "privacy": {
       "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+    }
+  },
+  "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa": {
+    "bundle_identifier": "com.ireloc.ios",
+    "name": "iReloc",
+    "version": "1.1.0",
+    "build_version": "10",
+    "min_os_version": "16.0",
+    "size": 6845016,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Used during location injection to keep iReloc active in the background and prevent system suspension from dropping the simulated location.",
+      "NSLocationWhenInUseUsageDescription": "Used during location injection to keep iReloc running in the background and trigger system Location Services subscription."
     }
   }
 }
