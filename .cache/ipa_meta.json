@@ -48,7 +48,9 @@
     "tv.danmaku.bilianime": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
     "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
     "com.javdb6.com": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
-    "com.zhangx16.WeBox": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa"
+    "com.zhangx16.WeBox": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa",
+    "com.linkpass888.airbeep": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
+    "io.github.ccch1mneyyy.dshgo": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
   },
   "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa": {
     "bundle_identifier": "com.amgiapp.AmgiApp",
@@ -1279,5 +1281,210 @@
       "WeBoxIcon"
     ],
     "privacy": {}
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa": {
+    "bundle_identifier": "com.linkpass888.airbeep",
+    "name": "AirBeep",
+    "version": "3.0.8",
+    "build_version": "27",
+    "min_os_version": "26.0",
+    "size": 255858,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa": {
+    "bundle_identifier": "com.linkpass888.airbeep",
+    "name": "AirBeep",
+    "version": "3.0.7",
+    "build_version": "26",
+    "min_os_version": "26.0",
+    "size": 256987,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.6/airbeep-v3.0.6-unsigned.ipa": {
+    "bundle_identifier": "com.linkpass888.airbeep",
+    "name": "AirBeep",
+    "version": "3.0.6",
+    "build_version": "20",
+    "min_os_version": "26.0",
+    "size": 255855,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa": {
+    "bundle_identifier": "com.linkpass888.airbeep",
+    "name": "AirBeep",
+    "version": "3.0.5",
+    "build_version": "19",
+    "min_os_version": "18.1",
+    "size": 260357,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa": {
+    "bundle_identifier": "com.linkpass888.airbeep",
+    "name": "AirBeep",
+    "version": "3.0.4",
+    "build_version": "18",
+    "min_os_version": "18.1",
+    "size": 259932,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa": {
+    "bundle_identifier": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "version": "2.3.0",
+    "build_version": "1",
+    "min_os_version": "15.0",
+    "size": 171934776,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+      "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+      "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+      "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+      "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+      "NSMicrophoneUsageDescription": "Used for voice input.",
+      "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+      "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+    }
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa": {
+    "bundle_identifier": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "version": "2.2.0",
+    "build_version": "1",
+    "min_os_version": "15.0",
+    "size": 171337977,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+      "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+      "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+      "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+      "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+      "NSMicrophoneUsageDescription": "Used for voice input.",
+      "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+      "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+    }
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa": {
+    "bundle_identifier": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "version": "2.1.2",
+    "build_version": "1",
+    "min_os_version": "15.0",
+    "size": 170557456,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+      "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+      "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+      "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+      "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+      "NSMicrophoneUsageDescription": "Used for voice input.",
+      "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+      "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+    }
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa": {
+    "bundle_identifier": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "version": "2.1.1",
+    "build_version": "1",
+    "min_os_version": "15.0",
+    "size": 170492291,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+      "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+      "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+      "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+      "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+      "NSMicrophoneUsageDescription": "Used for voice input.",
+      "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+      "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+    }
+  },
+  "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa": {
+    "bundle_identifier": "io.github.ccch1mneyyy.dshgo",
+    "name": "DSH Go",
+    "version": "2.1.0",
+    "build_version": "1",
+    "min_os_version": "15.0",
+    "size": 167368416,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+      "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+      "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+      "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+      "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+      "NSMicrophoneUsageDescription": "Used for voice input.",
+      "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+      "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+      "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+    }
   }
 }

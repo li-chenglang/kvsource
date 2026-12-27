@@ -205,6 +205,36 @@
       "inspectIpa": true,
       "versionSource": "auto",
       "maxVersions": 5
+    },
+    {
+      "enabled": true,
+      "repo": "LinkPass888/AirBeep",
+      "name": "AirBeep",
+      "developerName": "LinkPass888",
+      "subtitle": "Custom recording beep",
+      "localizedDescription": "Custom recording beep",
+      "iconURL": "",
+      "tintColor": "0A84FF",
+      "assetRegex": "airbeep-.*-unsigned\\.ipa$",
+      "includePrereleases": false,
+      "inspectIpa": true,
+      "versionSource": "auto",
+      "maxVersions": 5
+    },
+    {
+      "enabled": true,
+      "repo": "ccch1mneyyy/dsh-go",
+      "name": "dsh-Go",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电",
+      "localizedDescription": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "",
+      "tintColor": "0A84FF",
+      "assetRegex": "dsh-go-.*-ios-unsigned\\.ipa$",
+      "includePrereleases": false,
+      "inspectIpa": true,
+      "versionSource": "auto",
+      "maxVersions": 5
     }
   ],
   "upstreamSources": [],

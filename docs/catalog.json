@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:49:08Z",
-  "appCount": 13,
+  "generatedAt": "2026-12-27T16:02:22Z",
+  "appCount": 15,
   "origins": {
     "com.example.piliplus": {
       "origin": "github",
@@ -79,6 +79,18 @@
       "repo": "zhangx16/WeBox-for-IOS",
       "assetRegex": "WeBox-.*-unsigned\\.ipa$",
       "repoUrl": "https://github.com/zhangx16/WeBox-for-IOS"
+    },
+    "com.linkpass888.airbeep": {
+      "origin": "github",
+      "repo": "LinkPass888/AirBeep",
+      "assetRegex": "airbeep-.*-unsigned\\.ipa$",
+      "repoUrl": "https://github.com/LinkPass888/AirBeep"
+    },
+    "io.github.ccch1mneyyy.dshgo": {
+      "origin": "github",
+      "repo": "ccch1mneyyy/dsh-go",
+      "assetRegex": "dsh-go-.*-ios-unsigned\\.ipa$",
+      "repoUrl": "https://github.com/ccch1mneyyy/dsh-go"
     }
   },
   "warnings": []
