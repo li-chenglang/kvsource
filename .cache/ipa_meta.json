@@ -41,7 +41,10 @@
     "com.huamurui.ZhihuMinusMinus": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
     "com.mengangs.Cloudn": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
     "wow.caicai.coda": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
-    "com.ireloc.ios": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
+    "com.ireloc.ios": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+    "com.openminis.app": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa",
+    "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+    "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa"
   },
   "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa": {
     "bundle_identifier": "com.amgiapp.AmgiApp",
@@ -709,6 +712,207 @@
     "privacy": {
       "NSLocationAlwaysAndWhenInUseUsageDescription": "Used during location injection to keep iReloc active in the background and prevent system suspension from dropping the simulated location.",
       "NSLocationWhenInUseUsageDescription": "Used during location injection to keep iReloc running in the background and trigger system Location Services subscription."
+    }
+  },
+  "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa": {
+    "bundle_identifier": "com.openminis.app",
+    "name": "Minis",
+    "version": "1.17",
+    "build_version": "30",
+    "min_os_version": "16.0",
+    "size": 169334443,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSAlarmKitUsageDescription": "Minis uses AlarmKit so the AI agent can set alarms and timers on your behalf.",
+      "NSAppleMusicUsageDescription": "Minis uses media library access so the AI agent can search your music library and control playback on your behalf.",
+      "NSBluetoothAlwaysUsageDescription": "Minis uses Bluetooth so the AI agent can scan for, connect to, and communicate with nearby BLE devices on your behalf.",
+      "NSBluetoothPeripheralUsageDescription": "Minis uses Bluetooth so the AI agent can scan for, connect to, and communicate with nearby BLE devices on your behalf.",
+      "NSCalendarsFullAccessUsageDescription": "Minis uses calendar access so the AI agent can query your schedule, check availability, and create events on your behalf.",
+      "NSCalendarsUsageDescription": "Minis uses calendar access so the AI agent can query your schedule, check availability, and create events on your behalf.",
+      "NSCameraUsageDescription": "Minis needs camera access to take photos for AI conversations.",
+      "NSContactsUsageDescription": "Minis uses contacts access so the AI agent can search, view, and manage your contacts on your behalf.",
+      "NSFaceIDUsageDescription": "Minis uses Face ID to protect locked chat sessions so only you can view their contents.",
+      "NSHealthShareUsageDescription": "Minis uses HealthKit access so the AI agent can read your health data such as steps, heart rate, sleep, and workouts on your behalf.",
+      "NSHealthUpdateUsageDescription": "Minis uses HealthKit write access so the AI agent can log health data such as steps, weight, and water intake on your behalf.",
+      "NSHomeKitUsageDescription": "Minis uses HomeKit access so the AI agent can query and control your smart home accessories on your behalf.",
+      "NSLocalNetworkUsageDescription": "VM requires network access for SLIRP networking",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Minis to use your location while tasks run in the background, such as scheduled tasks that need your current location, like a weather reminder. Your location is sent only to the AI provider you've chosen.",
+      "NSLocationWhenInUseUsageDescription": "Minis uses your location when a task needs it, such as checking the weather, finding places nearby, or planning a route. Your location is sent only to the AI provider you've chosen for that conversation.",
+      "NSMicrophoneUsageDescription": "Minis needs microphone access for voice-to-text input in chat.",
+      "NSPhotoLibraryAddUsageDescription": "Minis needs permission to save videos and images to your photo library.",
+      "NSPhotoLibraryUsageDescription": "Minis needs photo library access to attach images to AI conversations.",
+      "NSRemindersFullAccessUsageDescription": "Minis uses reminders access so the AI agent can query and create reminders on your behalf.",
+      "NSRemindersUsageDescription": "Minis uses reminders access so the AI agent can query and create reminders on your behalf.",
+      "NSSpeechRecognitionUsageDescription": "Minis uses speech recognition to convert your voice into text messages."
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.93",
+    "build_version": "162",
+    "min_os_version": "15.0",
+    "size": 4409193,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.92",
+    "build_version": "161",
+    "min_os_version": "15.0",
+    "size": 4390961,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.91",
+    "build_version": "160",
+    "min_os_version": "15.0",
+    "size": 4370774,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.90",
+    "build_version": "144",
+    "min_os_version": "15.0",
+    "size": 4304521,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.80",
+    "build_version": "143",
+    "min_os_version": "15.0",
+    "size": 4250537,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share."
+    }
+  },
+  "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa": {
+    "bundle_identifier": "app.local.iPadn",
+    "name": "iPadn",
+    "version": "2.3.5",
+    "build_version": "41",
+    "min_os_version": "16.0",
+    "size": 49971723,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+      "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+    }
+  },
+  "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-lite-unsigned.ipa": {
+    "bundle_identifier": "app.local.iPadn",
+    "name": "iPadn",
+    "version": "2.3.4",
+    "build_version": "40",
+    "min_os_version": "16.0",
+    "size": 49848919,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+      "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+    }
+  },
+  "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-lite-unsigned.ipa": {
+    "bundle_identifier": "app.local.iPadn",
+    "name": "iPadn",
+    "version": "2.3.3",
+    "build_version": "39",
+    "min_os_version": "16.0",
+    "size": 49730145,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+      "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+    }
+  },
+  "https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-lite-unsigned.ipa": {
+    "bundle_identifier": "app.local.iPadn",
+    "name": "iPadn",
+    "version": "2.3.2",
+    "build_version": "38",
+    "min_os_version": "16.0",
+    "size": 46527099,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+      "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+    }
+  },
+  "https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-lite-unsigned.ipa": {
+    "bundle_identifier": "app.local.iPadn",
+    "name": "iPadn",
+    "version": "2.3.1",
+    "build_version": "37",
+    "min_os_version": "16.0",
+    "size": 46481444,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
+      "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
     }
   }
 }

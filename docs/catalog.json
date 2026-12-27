@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T15:28:00Z",
-  "appCount": 6,
+  "generatedAt": "2026-12-27T15:30:52Z",
+  "appCount": 9,
   "origins": {
     "com.example.piliplus": {
       "origin": "github",
@@ -37,9 +37,25 @@
       "repo": "copymuse/iReloc",
       "assetRegex": "iReloc-.*\\.ipa$",
       "repoUrl": "https://github.com/copymuse/iReloc"
+    },
+    "com.openminis.app": {
+      "origin": "github",
+      "repo": "OpenMinis/OpenMinis",
+      "assetRegex": "Minis-.*-30-basic-jit\\.ipa$",
+      "repoUrl": "https://github.com/OpenMinis/OpenMinis"
+    },
+    "cz.kolbi.wqfiles": {
+      "origin": "github",
+      "repo": "kolbicz/WQFiles",
+      "assetRegex": "WQFiles\\.ipa$",
+      "repoUrl": "https://github.com/kolbicz/WQFiles"
+    },
+    "app.local.iPadn": {
+      "origin": "github",
+      "repo": "mengangs/ipadn",
+      "assetRegex": "iPadn-.*-unsigned\\.ipa$",
+      "repoUrl": "https://github.com/mengangs/ipadn"
     }
   },
-  "warnings": [
-    "No matching .ipa release found for OpenMinis/OpenMinis (regex: Minis-.*-30-group-jit\\.ipa$)"
-  ]
+  "warnings": []
 }
