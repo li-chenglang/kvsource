@@ -7,329 +7,317 @@
   "tintColor": "0A84FF",
   "nsfw": false,
   "featuredApps": [
-    "azki.moye.MeloX",
-    "com.amgiapp.AmgiApp",
-    "com.google.ios.youtube",
-    "com.zhiliaoapp.musically"
+    "com.example.piliplus",
+    "com.taoo.xiutu",
+    "com.huamurui.ZhihuMinusMinus",
+    "com.mengangs.Cloudn",
+    "wow.caicai.coda"
   ],
   "apps": [
     {
-      "name": "MeloX",
-      "bundleIdentifier": "azki.moye.MeloX",
-      "developerName": "youshen2",
-      "subtitle": "原生 SwiftUI 第三方网易云音乐客户端",
-      "localizedDescription": "专为 iOS 和 macOS 原生开发的第三方网易云客户端，基于 SwiftUI 与 Liquid Glass 设计，参考 Apple Music 风格并提供特色功能。默认同步无 Watch 扩展的 iOS IPA 以避免个人签名 Watch Bundle ID 冲突。",
-      "iconURL": "https://kivisolipse.github.io/kvsource/icons/azki.moye.MeloX.png",
-      "category": "entertainment",
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "PiliPlus",
+      "localizedDescription": "PiliPlus",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.example.piliplus.png",
+      "category": "other",
       "versions": [
         {
-          "version": "2.0",
-          "date": "2026-12-12T07:52:42Z",
-          "localizedDescription": "[v1.6.1]\n## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.1`\n- Commit：`0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- 构建编号：`199`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了播放页悬浮窗歌词按钮的显示开关，隐藏后可将投送按钮从音量条右侧移到该位置\n- 增加了悬浮窗歌词背景不透明度设置，可将歌词背景调至透明，画中画窗口的实际底色取决于系统\n- 增加了歌曲和专辑的 🅴 标志，方便在搜索、曲目列表和播放页区分露骨内容版本\n- 修复了网易云音乐登录二维码失效的问题\n- 修复了歌曲播放结束或切歌后，听歌时长未正确上报到网易云音乐的问题\n- 修复了自上传且未匹配网易云曲库的网盘歌曲无法显示内嵌歌词的问题\n- 修复了大歌单随机播放容易重复开场的问题。网易云歌曲按云端顺序播放，起点会避开最近听过的歌曲，收藏歌曲页也可直接随机播放\n- 优化了 MelismaKit 歌词的排版和滚动效果，长按歌词可直接分享选中的句子（感谢 @kmgcc）\n- iOS 默认开启 MelismaKit 歌词渲染，保留已保存的开关设置\n\n## English\n\n- Added an option to hide the Floating Lyrics button in the player and move AirPlay from the volume slider to its place\n- Added a background opacity slider for floating lyrics. The lyrics background can be fully transparent, while the sys...",
-          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
-          "size": 29975508,
-          "buildVersion": "9110601",
-          "marketingVersion": "2.0 (v1.6.1)",
-          "minOSVersion": "26.0",
-          "sha256": "eb9dcc70948ccb0f457887b854d28cc397617991e26d65570e629303d26c4ef0"
-        },
-        {
-          "version": "2.0",
-          "date": "2026-12-05T12:37:23Z",
-          "localizedDescription": "[v1.6.0]\n## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.0`\n- Commit：`8dc1142308582a4e26e11598bd0d26e6418365a9`\n- 构建编号：`188`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了仅含 iPhone 和 iPad 应用的 IPA，可在 CI 构建和 GitHub Release 中与含 Apple Watch 应用的版本按需选择\n- 增加了网易云音乐扫码和短信验证码登录，可切换到官方网页继续登录\n- 增加了独立的音乐插件源设置，支持 QQ 音乐扫码登录和插件提供的网页登录，搜索与播放可沿用已登录的账号\n- 增加了首页、音乐库和底部标签栏的独立显示开关与排序，同一页面可在多处显示，首页的推荐也可隐藏或移动\n- 增加了歌单、排行榜和专辑曲目列表的封面展示，封面与序号并排显示，可在通用设置中关闭\n- 增加了锁屏全屏封面，可在系统播放设置中开启。支持网易云动态封面，没有动态素材时显示静态封面（感谢 @Hurt-In-Dream）\n- 增加了锁屏和控制中心的歌曲收藏按钮，可收藏或取消收藏当前播放的网易云歌曲\n- 增加了播放器内的 AirPlay 输出选择，连接 AirPlay 设备时歌词会按系统报告的输出延迟自动对齐\n- 增加了对第三方开源歌词库 MelismaKit 的支持，可在歌词外观设置中启用。支持逐字高亮、暂停时查看歌词，以及点按跳转时的逐行跟随动画。开启歌词模糊时，自动换行会同时虚化上一句的原文和翻译\n- 增加了播放器外观中的背景渲染画质选项，可在自动、高、标准和低之间选择以平衡观感与续航\n- 修复了 iPad 播放器歌词栏边缘裁掉间奏圆点和逐字高亮的问题\n- 修复了 iPad 常规宽度下从侧...",
-          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-no-watch-unsigned.ipa",
-          "size": 29832862,
-          "buildVersion": "9110600",
-          "marketingVersion": "2.0 (v1.6.0)",
-          "minOSVersion": "26.0",
-          "sha256": "cb554b1d13b1c0b34eefb7db00e0ddea47e56a8e1e090224c16391dd92e296ac"
+          "version": "2.2.2",
+          "date": "2026-12-27T13:25:45Z",
+          "localizedDescription": "[2.2.2-pre2]\n修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "buildVersion": "5726",
+          "marketingVersion": "2.2.2 (2.2.2-pre2)",
+          "minOSVersion": "15.0",
+          "sha256": "ddd9a8ff3f9584d277bf67bb2831de1a528f12017c0e4d72a203fee41f2f886c"
         }
       ],
-      "tintColor": "E63946",
+      "tintColor": "0A84FF",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSMicrophoneUsageDescription": "MeloX uses the microphone to identify nearby music on this device."
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
         }
       },
-      "version": "2.0",
-      "versionDate": "2026-12-12T07:52:42Z",
-      "versionDescription": "[v1.6.1]\n## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.1`\n- Commit：`0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- 构建编号：`199`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了播放页悬浮窗歌词按钮的显示开关，隐藏后可将投送按钮从音量条右侧移到该位置\n- 增加了悬浮窗歌词背景不透明度设置，可将歌词背景调至透明，画中画窗口的实际底色取决于系统\n- 增加了歌曲和专辑的 🅴 标志，方便在搜索、曲目列表和播放页区分露骨内容版本\n- 修复了网易云音乐登录二维码失效的问题\n- 修复了歌曲播放结束或切歌后，听歌时长未正确上报到网易云音乐的问题\n- 修复了自上传且未匹配网易云曲库的网盘歌曲无法显示内嵌歌词的问题\n- 修复了大歌单随机播放容易重复开场的问题。网易云歌曲按云端顺序播放，起点会避开最近听过的歌曲，收藏歌曲页也可直接随机播放\n- 优化了 MelismaKit 歌词的排版和滚动效果，长按歌词可直接分享选中的句子（感谢 @kmgcc）\n- iOS 默认开启 MelismaKit 歌词渲染，保留已保存的开关设置\n\n## English\n\n- Added an option to hide the Floating Lyrics button in the player and move AirPlay from the volume slider to its place\n- Added a background opacity slider for floating lyrics. The lyrics background can be fully transparent, while the sys...",
-      "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-no-watch-unsigned.ipa",
-      "size": 29975508
+      "version": "2.2.2",
+      "versionDate": "2026-12-27T13:25:45Z",
+      "versionDescription": "[2.2.2-pre2]\n修复 #3796 #3824\n修复 #3801 by @prolet1966\n修复 #3792 by @ShionjiArt\n修复 #3773 by @xiaquwan1001\n\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+      "size": 25155285
     },
     {
-      "name": "Amgi",
-      "bundleIdentifier": "com.amgiapp.AmgiApp",
-      "developerName": "antigluten",
-      "subtitle": "开源原生 iOS Anki 闪卡客户端",
-      "localizedDescription": "开源、离线优先的 Anki 兼容 iOS 闪卡客户端，底层通过 C FFI 封装官方 Anki Rust 引擎，原生支持 FSRS 调度算法、EPUB 阅读查词、图片遮挡与自建同步服务器。",
-      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.amgiapp.AmgiApp.png",
-      "category": "utilities",
+      "name": "qiongtu",
+      "bundleIdentifier": "com.taoo.xiutu",
+      "developerName": "iam567",
+      "subtitle": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App",
+      "localizedDescription": "美图 醒图APP 自用开发版。完全开源自用 无广告修图 App",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.taoo.xiutu.png",
+      "category": "other",
       "versions": [
         {
-          "version": "0.3.0",
-          "date": "2026-11-06T01:22:41Z",
-          "localizedDescription": "Amgi 0.3.0\n\nA fixes release with one new feature. Sync now finishes its media work after a\nmerge, card audio and text-to-speech behave, and the stats charts fit their\nlabels. You can also pick the app icon.\n\nRequires iOS 18 or later. The watchOS companion requires watchOS 11.\n\n## Highlights\n\n**App icon picker.** Settings → Appearance → App Icon offers five alternate\nicons. Dojang is the new default icon. The hand-lettered icon moves to the\npicker.\n\n## Fixes\n\n**Sync**\n- After a merge, media sync waits to finish, the same as after a full sync.\n- The merge flow no longer starts a media sync on its intermediate download.\n- After a full sync, Amgi fetches the media version when it is unknown.\n\n**Review and audio**\n- Text-to-speech reads the rendered text, not the HTML markup. Block tags\n  become spaces and entities are decoded.\n- Tap a speaking TTS button to stop it.\n- Replay includes native TTS, in order, and the audio state stays consistent.\n- Card audio stops when you leave the card.\n\n**Decks**\n- Sub-minute learning steps are kept, and steps show in their largest whole\n  unit, the same as desktop.\n- Swipe-to-delete keeps the deck row until you confirm the delete.\n\n**Stats**\n- Chart x-axis labels no longer collide.\n- Chart heights are capped at large text sizes, and the forecast footer\n  reflows to fit.\n\n**Reader**\n- Dictionary lookups ignore results from lookups you have already replaced.\n\n**Widgets**\n- The widget keeps the saved deck when there is no snapshot yet, and it shows\n  only real decks plus All Decks.\n\n**Engine**\n- Out-of-range values in engine requests are clamp...",
-          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa",
-          "size": 39858824,
-          "buildVersion": "8",
-          "minOSVersion": "18.0",
-          "sha256": "2fe0370b37059e616a8bc1ccd4fdcaf702bf972e34b23405a4181717298ead36"
+          "version": "0.5",
+          "date": "2026-12-20T15:12:12Z",
+          "localizedDescription": "穷图 v0.5：iOS 和 Mac 版。这一版没有安卓安装包，安卓最新的安装包还是 v0.4 里的那个，没有 AI Reels。\n\n> ⚠️ **AI Reels 是新做的**，作者自己还在边用边改。最近改的整段配音切句、字幕横排 / 竖排和 SRT 字幕文件，只用模拟接口试过。\n\n## 新增\n- **AI Reels**（iOS、Mac）：用照片或视频做适合发 Instagram 的短视频。视频走 Higgsfield 的接口，要你自己的 Higgsfield Key，可以选不同的视频模型。\n  - **图生视频**：照片转场（首尾帧一镜到底）、运镜混剪、修图前后、参考生成、文字生成。\n  - **视频生视频**：视频翻拍、名师镜头（按 17 位导演 / 摄影师的拍法和 8 种电影机重新导演）、梦幻视频（构图运镜不变，变成新海诚风等动漫感画面）、意境开场（AI 写内心独白和分镜，配音、字幕、黑场淡入淡出）。\n  - **后台生成**：点生成就交给后台，同一种做法可以同时跑好几条；做好或失败发系统通知。断网、退出 App 后回来接着取，已经交给 Higgsfield 的不重复提交、不重复扣费。\n  - **任务和作品**：看进行中的、没做完的和做好的视频，可以播放、保存、导出、删除。\"全部文件\"列出每个任务留下的每个视频（成片、配乐版、配音版、每一段），能看、能存、能放回作品里。\n  - **配音**：OpenAI 24 种按年龄、性格、口音分的音色，或者 HeyGen 声音库（可以选自己克隆的声音）；语速 0.7–1.5 倍；成片出来后还能改声音、语速、字幕再配一次，不重做画面。\n  - **字幕**：横排、竖排或不加；每条另存一份 SRT 字幕文件，可以导出拿去剪辑软件里用。\n  - **配乐**：接 Suno（sunoapi.org）作纯音乐，有独白的地方自动压低，可以关掉。\n  - 分段、清晰度、时长按钮上标着整条大约多少钱（Higgsfield 估价，不收费）；失败的段写清楚是哪一步、为什么、扣没扣钱。\n- **AI 修图加 Higgsfield 服务商**：Grok Image 2.0、Qwen Image 3、Marketing Studio、Ideogram 4.0，和 AI Reels 共用一个 Key。\n- **Mac 版加上封神、摄影棚、漫画人生、满意脸型和草稿恢复。**\n- **换衣服**：51 款、颜色、裙摆、照着图换、补换；**我的衣橱**把衣服存下来换到别的照片，可以批量换。\n- **手动消除**：智能消除、仿制、还原；**AI 修手**，可选女生（自然 / 修长 / 美甲）、男生、小孩的手。\n- **塑形**每一项都加了 AI 版。\n- **智能构图、身体提亮、统一风格批量处理。**\n- **大师**加到 47 位，点一下直接生成。\n- **AI 修图题材优化**：美食、女生、男生、儿童、宠物、风景、城市、建筑、人文扫街、活动、影棚商业共 90 项。\n- 女性发型加到 50 个。\n- 美颜找脸：好几张脸时先框出来让你点，点画面没认出的脸也能加进来。\n- 导出保留原片的拍摄信息（相机、镜头、曝光、拍摄时间），不带位置。\n\n## 修复\n- 步骤多了不卡：每步算完定成一张图再往下算。\n- AI 出错的提示放到面板最上面，不再被挤到看不见。\n- AI 修手和涂抹不留残影，修完的手不再变小。\n- 大师构图：人很小、逆光、背对时不再被当成没人的场景把人去掉。\n- 换衣服：挑款式时不会误涂，别处涂过的不带进来。\n\n## 下载\n- `Qiongtu-v0.5.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n-...",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa",
+          "size": 25336258,
+          "buildVersion": "5",
+          "minOSVersion": "17.0",
+          "sha256": "7c21fc9ea730f8f4c04d836c4eb4bb0c1270eb3b4b48a85eba0ed67105020c16"
         },
         {
-          "version": "0.2.0",
-          "date": "2026-09-19T00:56:38Z",
-          "localizedDescription": "Amgi 0.2.0\n\nTwo things that were quietly broken got fixed: media sync now waits for the\nengine to report completion instead of firing and forgetting, and collection\nmaintenance is addressed through the service the FFI actually dispatches. The\nrest is reach and polish — Shortcuts and Siri actions, a streak card, duplicate\ndetection in the browser, decks as a grid, keyboard control in the reviewer, and\na Human Interface Guidelines pass over the deck, settings and review screens.\n\nRequires iOS 18 or later. The watchOS companion requires watchOS 11.\n\n## Highlights\n\n**Shortcuts and Siri.** Study a deck, sync the collection, or ask how many cards\nare due — from the Shortcuts app, Spotlight, or by voice.\n\n**Media sync tells the truth.** It polls the engine to completion instead of\nfiring and forgetting, and shows the engine's own progress text. The protobuf\nprogress fields are localized display lines with no numbers in them, so the old\ncode parsed nil out of every one and showed \"Syncing media 0/0\" for an entire\ndownload. (PR #27, thanks to @myaumura)\n\n**Duplicate notes.** Find notes that share a first field — the question Anki's\n`dupe:` operator does not answer, since it only tells you who else has *this*\nvalue. Unused tags can now be cleared from the tag manager too.\n\n**A streak worth watching.** The Stats dashboard opens with your current streak\nmeasured against the same point last month, and every chart now carries a\nVoiceOver summary instead of being an unlabelled image.\n\n**Decks as a grid.** The library lists decks as rows or as a grid, with a\ntoolbar rebuilt around Sync,...",
-          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.2.0/AmgiApp-unsigned.ipa",
-          "size": 30673974,
-          "buildVersion": "7",
-          "minOSVersion": "18.0",
-          "sha256": "95ece534caaa34319d607e567c3d3674026301c299e4e904b9241fdef24fc51d"
+          "version": "0.4",
+          "date": "2026-11-23T18:36:43Z",
+          "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打开\"竖排\"，字从上往下写，一列写完换到左边一列，标点换成竖排的写法；行距用来调列和列之间的距离。\n- **文字框可以拉边**：横排拖右边改宽窄，竖排拖下边改高矮，字排满了自动换行或换列。\n- **输入文字时回车换行**（竖排就是换列），写完点\"完成\"。\n- **美体\"AI 补背景\"开关**（在背景保护旁边）：打开后让 AI 去掉人、补出后面的背景，人让出来的地方用它填（计一次费）；关掉就用本机的做法。\n- **自动拼图拼完进拼接页**：截图和裁剪位置已经摆好，接缝没对上的地方可以拖把手手动对齐。\n\n## 修复\n- 美体背景保护：背景在人的边缘附近会平滑过渡，不再出现两张图叠在一起的重影和糊成一片的颜色。拉得很厉害时，建议打开 AI 补背景。\n\n## 下载\n- `Qiongtu-v0.4.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.4.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n- `Qiongtu-android-v0.4.apk`：Android 10+，64 位手机。调试签名的测试版，可以直接覆盖安装之前的 v0.1 / v0.3。",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.4/Qiongtu-v0.4.ipa",
+          "size": 23151649,
+          "buildVersion": "4",
+          "minOSVersion": "17.0",
+          "sha256": "9d8513751f91413a3a0fac426370ed4e3e5cd3d92bdb00fa6bc2c876533cf8b9"
         },
         {
-          "version": "0.1.0",
-          "date": "2026-09-02T11:44:48Z",
-          "localizedDescription": "Amgi 0.1.0\n\nThe engine moves to Anki 26.05 (from 25.09.2), and Amgi switches to\n`0.MINOR.PATCH` versions. Most of this release is a correctness and speed pass:\nblocking engine calls left the main thread, reviews and edits stopped getting\nlost without an error, and startup can recover from a failure.\n\nRequires iOS 18 or later. The watchOS companion requires watchOS 11.\n\n## Highlights\n\n**Anki 26.05 engine.** The bundled Rust engine is now upstream Anki 26.05.\n\n**Suspend and bury.** Suspend or bury a card from one menu in the reviewer. The\nmenu also shows the card's flag.\n\n**Go past today's limit.** A deck can take more new or review cards than its\ndaily limit allows.\n\n**Switch profiles without a relaunch.** Profile switching happens in the app,\nand each profile keeps its own sync login in the keychain.\n\n**Widgets forecast the day.** Widgets show due counts from a precomputed\nforecast that follows Anki's day boundary, and refresh after a sync.\n\n**Liquid Glass on iOS 26.** Floating controls use the new system material.\n\n**Browse from the library.** The library toolbar now opens Browse.\n\n## Fixes\n\n**Data you could lose**\n- Reviews, edits and study data are no longer dropped without an error.\n- Startup recovers from a failure, and backups are no longer lost.\n- Removing notes calls the correct engine method.\n\n**Speed**\n- Engine calls, card rendering, images and snapshots run off the main thread.\n- The next card is prefetched, and the 450 ms pause after an answer is gone.\n- Browse, Stats, the heatmap and the deck list do less work per redraw.\n\n**Review**\n- A failed start shows a...",
-          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.1.0/AmgiApp-unsigned.ipa",
-          "size": 29862010,
-          "buildVersion": "6",
-          "minOSVersion": "18.0",
-          "sha256": "497992e701baf24ba2ac18c318e353b162061d0af0e2f2cb2cdc5e67aaca89d7"
+          "version": "0.3",
+          "date": "2026-11-22T17:48:34Z",
+          "localizedDescription": "穷图 iOS v0.3。\n\n## 新增\n- **女 / 男开关**：一键美颜、AI 美体、一键美体、发型、染发、发质发量、妆容都有男士的一套。男士 16 种发型（寸头、渐变寸、油头、锡纸烫、韩式中分……）、12 种染发色，还能修鬓角、去胡茬、修胡型、加胡子。\n- **形状**（装饰里）：矩形（可圆角、切角）、圆、多边形、星形、心形、箭头、气泡，可调颜色、描边、阴影、大小，做字幕条、标签底很方便。\n- **装饰不会被 AI 画死**：文字、贴纸、形状和图层浮在照片上面，之后再用 AI 修图，AI 只处理下面的照片。图层面板里也能看到这些装饰，点一下就能接着改。\n- **历史图库：处理步骤**。每张图可以查看从原图开始做了哪些步骤，并一键套用到新照片（AI 步骤会按原指令重新生成）。\n- **主页\"自动拼图\"**（替换了马赛克）：自动找出相册里最近一组连续截图，去掉重复部分和固定的标题栏、输入框，拼成一张长图。\n- **拼接可以推拉裁剪**：每张图的两头都有把手，拖动就能裁。\n- **涂鸦**：自动圆润（画圈变圆、线条去手抖）；妆容笔只画在识别到的五官上，笔触更淡；图案笔新增樱花、落叶、雨滴、雪花、音符，可调间距、散布、大小、角度、数量。\n- **特效随机度**：雪花、光斑、星芒这类效果每次选都重新随机，可以一键\"随机\"，还能调随机度。\n\n## 修复\n- 大师构图拍空场景（比如办公室）时不会再凭空加一个人。\n- 三分法等构图不会再把网格辅助线画进照片。\n\n## 安装\n- Release 配置编译，iOS 17+。\n- IPA 用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.3/Qiongtu-v0.3.ipa",
+          "size": 21330361,
+          "buildVersion": "3",
+          "minOSVersion": "17.0",
+          "sha256": "8928efb7cbf58141dc2ddbe8ddad50be3083b5e8fb2e4c62cd66c8ca1e0391ef"
         },
         {
-          "version": "0.1.0",
-          "date": "2026-07-26T11:56:03Z",
-          "localizedDescription": "[v0.0.5]\nAmgi 0.0.5\n\nThe Apple Watch app arrives, and the reviewer can draw simple cards natively\ninstead of in a web view. This release also contains the 0.0.4 work, which was\nnever published on its own: the Reader tab, multiple profiles and per-deck\nstudy options.\n\nRequires iOS 18 or later. The watchOS companion requires watchOS 11.\n\n## Highlights\n\n**Apple Watch app.** Review decks, see stats and sign in to sync from the watch.\n\n**Native card renderer.** Simple cards render as native views, with a native\ntyped-answer field and audio player. Settings → Card Rendering chooses the mode,\nand you can override it per template.\n\n**Reader tab.** Read books chapter by chapter, with Yomitan-compatible offline\ndictionary lookups, lookup history and dictionary audio. Make a note from a\nlookup in one step. Choose fonts (Korean first), vertical writing and themes.\n\n**Multiple profiles.** Each profile has its own Anki collection and sync\nsettings. An existing collection moves into the first profile at first launch.\n\n**Per-deck study options.** Edit FSRS weights with the optimizer and simulator,\nmanage presets, and set Easy Days, bury rules and the answer timer.\n\n**Minimal theme.** A fourth built-in theme, and the new default.\n\n**Browse.** Select several notes and add or remove tags in one step.\n\n## Fixes\n\n- The deck list and deck detail update after you add a note, review or change\n  deck options.\n- The answer reveal cross-dissolves instead of a 3D flip.\n- The deck detail tile shows the deck's own name, not its full path.\n\n**Full Changelog**: https://github.com/antigluten/amgi/compare/v0.0.3....",
-          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.0.5/AmgiApp-unsigned.ipa",
-          "size": 28277117,
+          "version": "0.2",
+          "date": "2026-11-22T16:51:54Z",
+          "localizedDescription": "穷图 iOS v0.2。\n\n## 新增\n- **特效**（新工具，在滤镜后面）：40 种本地特效，分光、模糊、复古、氛围四组——黑柔、白柔、柔焦、轮廓光、逆光光晕、星芒、丁达尔光、漏光、树影、背景虚化、动态模糊、录像带、故障、雪花、樱花飘落等；部分可换颜色和样式。另有 🤖 AI 一键换天 12 种。\n- **AI 修图 · 创意玩法** 🤖：55 种，分漫画、卡通、艺术、分身、趣味、氛围六类（日漫、韩漫、美漫、像素小人、水彩、油画、分身等）。\n- **大师构图** 🤖：大师风格除了调色，还可以按这位摄影师的取景习惯重新构图；也可以切回原构图。\n- **草稿箱**：编辑时每确认一步、AI 结果一出来都会自动存草稿；App 意外退出后重新打开，可以选接着编辑还是不要了。\n- 漫画人生、摄影棚改成分步流程；满意脸型；AI 构图可换画幅；修手抖；图层加 🤖 AI 融合；AI 修复加\"去 AI 味\"。\n\n## 改进\n- \"再生成一次\"每次会换一个方向，不会几次都出来差不多的图。\n- AI 结果加柔化滑块，默认 0。\n- 大师风格的指令只描述光线和色调手法，减少被服务商审核误拒。\n- 三分法等构图指令不会再把网格辅助线画进照片里。\n- 修了星芒特效里一处可能导致闪退的问题。\n\n## 安装\n- Release 配置编译，iOS 17+。\n- IPA 用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.2/Qiongtu-v0.2.ipa",
+          "size": 21161978,
+          "buildVersion": "2",
+          "minOSVersion": "17.0",
+          "sha256": "07e621295d289cfb368876ec6bf61b0df03af472ecd7ca07e2a5a652a71129c0"
+        },
+        {
+          "version": "0.1",
+          "date": "2026-11-22T06:21:50Z",
+          "localizedDescription": "穷图 iOS 首个版本。\n\n- Release 配置编译，iOS 17+。\n- IPA 用个人开发者证书签名（development / debugging），只能装在已在这个开发者账号里登记过的设备上；其他设备需要用自己的证书重新签名（比如用 Sideloadly / AltStore）。",
+          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.1/Qiongtu-v0.1.ipa",
+          "size": 20929761,
           "buildVersion": "1",
-          "marketingVersion": "0.1.0 (v0.0.5)",
-          "minOSVersion": "18.0",
-          "sha256": "66cdc5a05f84f1923f5ab1ded058bb61905001cb901ef168673889b2690d4711"
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-04-29T13:16:04Z",
-          "localizedDescription": "[v0.0.3]\nAmgi 0.0.3\n\nThemes, image occlusion, a Settings tab and a card template editor. This is\nalso the first release that CI builds and attaches as an unsigned IPA.\n\nRequires iOS 18 or later.\n\n## Highlights\n\n**Themes.** Vivid and Muted palettes in light, dark or system appearance. The\napp and the home-screen widgets share the choice.\n\n**Image occlusion.** Create and edit image-occlusion notes with rectangle,\nellipse, polygon and text masks. Review matches upstream Anki.\n\n**Settings tab.** Appearance, Sync, Editing, Maintenance and About in one place.\n\n**Card template editor.** Edit the front, back and styling, with a live preview\nfrom the Rust render engine.\n\n**Stats.** A retrievability histogram, a faster year-long heatmap, and two-axis\ntooltips for Future Due and Reviews.\n\n**Browse.** Manage tags, edit fields with audio playback and HTML preview, and\nrebuild or empty filtered decks.\n\n**Maintenance.** Empty Cards and Media Check reports.\n\nMajor fork contribution by [DreamAfar](https://github.com/DreamAfar). See\n`CONTRIBUTORS.md`.\n\n**Full Changelog**: https://github.com/antigluten/amgi/compare/v0.0.2...v0.0.3\n\n---\n\nUnsigned iOS IPA build. Sign locally with [AltStore](https://altstore.io/) or [Sideloadly](https://sideloadly.io/) using your own Apple ID.\n\n### Install\n\n1. Download `AmgiApp-unsigned.ipa` from this release.\n2. Open AltStore or Sideloadly on your computer.\n3. Drag the IPA into the tool and sign with your Apple ID.\n4. Install on your device.\n\nFree Apple IDs: install lasts 7 days. Paid Apple Developer Program: 1 year.\n\n### Verify\n\n```\nshasum -a 256 AmgiApp-unsigned.ip...",
-          "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.0.3/AmgiApp-unsigned.ipa",
-          "size": 10889780,
-          "buildVersion": "1-v0.0.3",
-          "marketingVersion": "0.1.0 (v0.0.3)",
-          "minOSVersion": "18.0",
-          "sha256": "35f82364265416b8288c2cde25c83ad484c59ec9cef3fd8d4e855ea7b6a8f488"
+          "minOSVersion": "17.0",
+          "sha256": "fbfbd7e8f02cc02a44c1883dc899015a57cf32a006d9d9337cab0a3cbda3f4b0"
         }
       ],
-      "tintColor": "C8372D",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.3.0",
-      "versionDate": "2026-11-06T01:22:41Z",
-      "versionDescription": "Amgi 0.3.0\n\nA fixes release with one new feature. Sync now finishes its media work after a\nmerge, card audio and text-to-speech behave, and the stats charts fit their\nlabels. You can also pick the app icon.\n\nRequires iOS 18 or later. The watchOS companion requires watchOS 11.\n\n## Highlights\n\n**App icon picker.** Settings → Appearance → App Icon offers five alternate\nicons. Dojang is the new default icon. The hand-lettered icon moves to the\npicker.\n\n## Fixes\n\n**Sync**\n- After a merge, media sync waits to finish, the same as after a full sync.\n- The merge flow no longer starts a media sync on its intermediate download.\n- After a full sync, Amgi fetches the media version when it is unknown.\n\n**Review and audio**\n- Text-to-speech reads the rendered text, not the HTML markup. Block tags\n  become spaces and entities are decoded.\n- Tap a speaking TTS button to stop it.\n- Replay includes native TTS, in order, and the audio state stays consistent.\n- Card audio stops when you leave the card.\n\n**Decks**\n- Sub-minute learning steps are kept, and steps show in their largest whole\n  unit, the same as desktop.\n- Swipe-to-delete keeps the deck row until you confirm the delete.\n\n**Stats**\n- Chart x-axis labels no longer collide.\n- Chart heights are capped at large text sizes, and the forecast footer\n  reflows to fit.\n\n**Reader**\n- Dictionary lookups ignore results from lookups you have already replaced.\n\n**Widgets**\n- The widget keeps the saved deck when there is no snapshot yet, and it shows\n  only real decks plus All Decks.\n\n**Engine**\n- Out-of-range values in engine requests are clamp...",
-      "downloadURL": "https://github.com/antigluten/amgi/releases/download/v0.3.0/AmgiApp-unsigned.ipa",
-      "size": 39858824
-    },
-    {
-      "name": "YTKACE",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "itzzace",
-      "subtitle": "开源 YouTube 增强版（去广告 / 下载 / 后台播放）",
-      "localizedDescription": "免费开源的 iOS YouTube 增强与下载客户端，内置 SponsorBlock、后台播放、画中画、视频下载及界面定制（含 Liquid Glass 风格）。默认匹配 iOS 17+ 版本，若需 iOS 16 版本可在网页 GUI 中将正则改为 iOS16。",
-      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.google.ios.youtube.png",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "21.51.1",
-          "date": "2026-12-22T18:51:28Z",
-          "localizedDescription": "[v1.3.1]\nWhat's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.3.1_YouTube_21.51.1.ipa` for iOS 17 and newer\n• `YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-          "size": 146940564,
-          "buildVersion": "21.51.1",
-          "marketingVersion": "21.51.1 (v1.3.1)",
-          "minOSVersion": "17.0",
-          "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06"
-        },
-        {
-          "version": "21.51.1",
-          "date": "2026-12-21T20:15:04Z",
-          "localizedDescription": "[v1.3.0]\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.51.1\n• Captions in PiP\n• Rename player buttons: tap a button in the button editor, including YouTube's own ⋯ items and Loop's \"On\"\n• Swipe to the next Short with comments open (Close Comments or Keep Comments)\n• Experiments page: turn YouTube's test features on or off, with search and topic filters\n• Remove Members-Only Videos\n• Remove Upcoming Streams\n• Remove Channel List on Subscriptions\n• Remove Join Button\n• Remove the ⓘ, sort and community buttons at the top of comments\n• Keep Previews Muted\n• Keep Tab Bar Visible\n• Disable Hints\n• Open Copied Link\n• Mute, Share and Copy Link player buttons\n• Original Audio: play the video's own language instead of an AI dub\n• Lock Hold Speed and Turn Off Hold to Speed Up\n• Turn Off Chapter Snapping\n• Time Left and 24-Hour End Time\n• Remove Fullscreen Title\n• Pinch zoom can be turned off\n• Queue: Only Add Queued Videos and Remove Watched from Queue\n• Shorts: remove the Shorts menu, ✦, Mute, More, channel, Subscribe, video title, links, progress bar, comment box and top bar\n• Shorts settings reorganized into Top Bar, Side Buttons, Video Info and When Paused\n• SponsorBlock: Mute segments, Duration Without Segments, Full Video Label, and see or replace your User ID\n• New tab choices: Movies, Courses, Playables and Charts\n• iPhone Duo Laptop OLED Black\n• Hide Premium Promos now also hides Get Premium on the You page and the Premium shelf on Home\n• Remove Mixes, Remove Posts and Remove Horizontal Shelves catch more, including news shelves\n• Loop now uses YouTube's own repeat, so videos p...",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
-          "size": 146933347,
-          "buildVersion": "21.51.1-v1.3.0",
-          "marketingVersion": "21.51.1 (v1.3.0)",
-          "minOSVersion": "17.0",
-          "sha256": "064272d041311f8c13a121dd0aeb674176642dc7207cbe826044bded28018375"
-        },
-        {
-          "version": "21.50.4",
-          "date": "2026-12-13T21:15:42Z",
-          "localizedDescription": "[v1.2.2]\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.50.4\n• Pause and resume downloads\n• Added YTKACE Compact tab bar (about the size of YouTube's)\n• Added Portrait Fullscreen\n• Added Still Frame Thumbnails\n• Shorts speed up to 5x, plus a Shorts speed button\n• Added Low Contrast\n• Added update alerts\n• Added app icon picker\n• Added 120 Hz\n• Added Quick Setup on first launch\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo\n• Casting finds TVs on sideloaded installs\n\nFixed:\n• Hide Voice Search not hiding the mic\n• Hold Search to Open Link doing nothing\n• OLED action sheets not going black\n• Renaming the Library tab not sticking\n• Feed posts removing the whole section instead of just the post\n• Custom tabs vanishing on the Shorts tab bar\n• Disable HDR in LiveContainer\n• Crash on video start with Classic Quality Menu\n• Direct download audio quality and untitled playlist downloads\n• Downloads stopping at the length of the playing video\n• Play Shorts Once not working on its own\n• TV stream playback\n\nYouTube 21.50.4 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.2_YouTube_21.50.4.ipa` for iOS 17 and newer\n• `YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_21.50.4.ipa",
-          "size": 146182910,
-          "buildVersion": "21.50.4",
-          "marketingVersion": "21.50.4 (v1.2.2)",
-          "minOSVersion": "17.0",
-          "sha256": "6f12f3fe82c502b6b31543a9ab62ecf1de3fdb6d5a92f224a0d9b4ba3631345b"
-        },
-        {
-          "version": "21.49.5",
-          "date": "2026-12-07T17:57:10Z",
-          "localizedDescription": "[v1.2.1]\nby @itzzace0\n\nWhat's new:\n• Updated to YouTube 21.49.5\n• Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n• Added Classic Font (turns off YouTube's new title font)\n• Added Remove Comment GIFs\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%\n• Added PiP Only With Button\n• Added Remove Ask\n• Added Remove Lens\n• Ukrainian translation\n\nFixed:\n• Dynamic Island showing Now Playing while the app is open with Background Audio on\n• Menu icons and text not lining up\n• Profile picture not showing in the iPhone Duo tab bar\n• TV client downloads failing on newer YouTube players\n• Tab bar freezing after swiping out of a Short\n• Hidden Save button coming back when a Short is paused\n• Download spacing and Ask overlapping other buttons\n• Thanks not hiding and Ask not moving into ⋯\n• iPad fullscreen bar cutting off buttons\n• ⋯ rows in right-to-left languages\n• Missing Shorts and post markers\n• Shorts download button landing on Like and ⋯ moving down after switching tabs\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n• `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
-          "size": 145153499,
-          "buildVersion": "21.49.5",
-          "marketingVersion": "21.49.5 (v1.2.1)",
-          "minOSVersion": "17.0",
-          "sha256": "4a4780ccd61bb62f857a43b4faf21b47854027b61026aea4ef52bd345c4b6453"
-        },
-        {
-          "version": "21.47.6",
-          "date": "2026-12-02T17:35:52Z",
-          "localizedDescription": "[v1.2.0]\nby @itzzace0\n\nWhat's new:\n• Fullscreen bar editor: reorder buttons and move them into or out of ⋯, with Quality and Speed showing their current values\n• Report, Remix and Thanks can be hidden from the fullscreen ⋯ menu\n• Added Fix AirPlay on Roku\n• Added Disable Ambient Mode\n• Added Stop Feed Previews\n• Added Show End Time\n• Added Hide Tab Dots\n• Added Hide Voice Search\n• Added Disable Lock Screen Scrubbing\n• Added Keep Posts on Channels\n• Added Hold Search to Open Link (hold the search button to open a copied YouTube link)\n• Added a Whole Video Limit for Swipe Range\n• Added Auto Fullscreen Only When Open for the iPhone Duo\n• Reworked the iPhone Duo Laptop Layout\n• Backups can now be settings only\n• Messages and Search can now be hidden in the Shorts top bar too\n\nFixed:\n• Home feed jumping back to the top with Normal Home Layout\n• Tab bar stuck on Home after swiping out of a Short\n• Remove Suggested Videos hiding the whole watch page\n• Remove Comments leaving an empty gap\n• Settings gear missing in some languages\n• Liquid Glass tab bar turning white and shrinking on Shorts opened outside the Shorts tab\n• Dislikes missing next to likes on newer videos\n• Short descriptions showing another video's dislike count\n• Lock screen skip buttons showing while playing downloads\n\nYouTube 21.47.6 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.2.0_YouTube_21.47.6.ipa` for iOS 17 and newer\n• `YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-          "size": 143520669,
-          "buildVersion": "21.47.6",
-          "marketingVersion": "21.47.6 (v1.2.0)",
-          "minOSVersion": "17.0",
-          "sha256": "73e6de5a8066cc1b4171e754dfb4cefb8e8b10bf554171943c45e820ae97a75d"
-        }
-      ],
-      "tintColor": "FF0000",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-home.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/video-player.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/download-library.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-settings.png"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-home.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/video-player.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/download-library.png",
-        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-settings.png"
-      ],
+      "tintColor": "0A84FF",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSAppleMusicUsageDescription": "This lets you add your own audio files to your videos.",
-          "NSBluetoothPeripheralUsageDescription": "YouTube needs bluetooth access to scan for nearby Cast devices.",
-          "NSCameraUsageDescription": "This lets you create videos using the app.",
-          "NSContactsUsageDescription": "Your contacts will be sent to YouTube servers to help you find friends to share videos with.",
-          "NSLocalNetworkUsageDescription": "Access to your network allows YouTube to discover and connect to devices such as your TV.",
-          "NSLocationWhenInUseUsageDescription": "This enables local content discovery, improved recommendations, and enhanced search results.",
-          "NSMicrophoneUsageDescription": "This lets you include audio with your videos and search using your voice.",
-          "NSPhotoLibraryUsageDescription": "This lets you upload media you've already created.",
-          "NSUserTrackingUsageDescription": "To personalize ads and provide ad measurement, YouTube will link activity from this app with activity from non-Google apps and websites."
+          "NSCameraUsageDescription": "拍一张照片用来编辑",
+          "NSPhotoLibraryAddUsageDescription": "把修好的图片保存到相册",
+          "NSPhotoLibraryUsageDescription": "从相册选择要编辑的图片，并把修好的图片存回相册"
         }
       },
-      "version": "21.51.1",
-      "versionDate": "2026-12-22T18:51:28Z",
-      "versionDescription": "[v1.3.1]\nWhat's new:\n• PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n• Crash opening menus with Glass Menus\n• Tab bar staying on screen in fullscreen and on the watch page\n• Tab bar sinking lower or jumping up the screen\n• Highlighted tab jumping to another tab on launch\n• Glass tab bar too wide on iPad\n• Added tabs showing white icons in light mode with Hide Tab Labels\n• Tab bar settings missing from settings search\n• Loop not turning off from YouTube's own Loop switch, and the ⋯ menu showing Loop as On after turning it off\n• Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n• Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n• Channel page ⋯ menu hiding the search and ⋯ buttons when it closes\n• iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.3.1_YouTube_21.51.1.ipa` for iOS 17 and newer\n• `YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-      "size": 146940564
+      "version": "0.5",
+      "versionDate": "2026-12-20T15:12:12Z",
+      "versionDescription": "穷图 v0.5：iOS 和 Mac 版。这一版没有安卓安装包，安卓最新的安装包还是 v0.4 里的那个，没有 AI Reels。\n\n> ⚠️ **AI Reels 是新做的**，作者自己还在边用边改。最近改的整段配音切句、字幕横排 / 竖排和 SRT 字幕文件，只用模拟接口试过。\n\n## 新增\n- **AI Reels**（iOS、Mac）：用照片或视频做适合发 Instagram 的短视频。视频走 Higgsfield 的接口，要你自己的 Higgsfield Key，可以选不同的视频模型。\n  - **图生视频**：照片转场（首尾帧一镜到底）、运镜混剪、修图前后、参考生成、文字生成。\n  - **视频生视频**：视频翻拍、名师镜头（按 17 位导演 / 摄影师的拍法和 8 种电影机重新导演）、梦幻视频（构图运镜不变，变成新海诚风等动漫感画面）、意境开场（AI 写内心独白和分镜，配音、字幕、黑场淡入淡出）。\n  - **后台生成**：点生成就交给后台，同一种做法可以同时跑好几条；做好或失败发系统通知。断网、退出 App 后回来接着取，已经交给 Higgsfield 的不重复提交、不重复扣费。\n  - **任务和作品**：看进行中的、没做完的和做好的视频，可以播放、保存、导出、删除。\"全部文件\"列出每个任务留下的每个视频（成片、配乐版、配音版、每一段），能看、能存、能放回作品里。\n  - **配音**：OpenAI 24 种按年龄、性格、口音分的音色，或者 HeyGen 声音库（可以选自己克隆的声音）；语速 0.7–1.5 倍；成片出来后还能改声音、语速、字幕再配一次，不重做画面。\n  - **字幕**：横排、竖排或不加；每条另存一份 SRT 字幕文件，可以导出拿去剪辑软件里用。\n  - **配乐**：接 Suno（sunoapi.org）作纯音乐，有独白的地方自动压低，可以关掉。\n  - 分段、清晰度、时长按钮上标着整条大约多少钱（Higgsfield 估价，不收费）；失败的段写清楚是哪一步、为什么、扣没扣钱。\n- **AI 修图加 Higgsfield 服务商**：Grok Image 2.0、Qwen Image 3、Marketing Studio、Ideogram 4.0，和 AI Reels 共用一个 Key。\n- **Mac 版加上封神、摄影棚、漫画人生、满意脸型和草稿恢复。**\n- **换衣服**：51 款、颜色、裙摆、照着图换、补换；**我的衣橱**把衣服存下来换到别的照片，可以批量换。\n- **手动消除**：智能消除、仿制、还原；**AI 修手**，可选女生（自然 / 修长 / 美甲）、男生、小孩的手。\n- **塑形**每一项都加了 AI 版。\n- **智能构图、身体提亮、统一风格批量处理。**\n- **大师**加到 47 位，点一下直接生成。\n- **AI 修图题材优化**：美食、女生、男生、儿童、宠物、风景、城市、建筑、人文扫街、活动、影棚商业共 90 项。\n- 女性发型加到 50 个。\n- 美颜找脸：好几张脸时先框出来让你点，点画面没认出的脸也能加进来。\n- 导出保留原片的拍摄信息（相机、镜头、曝光、拍摄时间），不带位置。\n\n## 修复\n- 步骤多了不卡：每步算完定成一张图再往下算。\n- AI 出错的提示放到面板最上面，不再被挤到看不见。\n- AI 修手和涂抹不留残影，修完的手不再变小。\n- 大师构图：人很小、逆光、背对时不再被当成没人的场景把人去掉。\n- 换衣服：挑款式时不会误涂，别处涂过的不带进来。\n\n## 下载\n- `Qiongtu-v0.5.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n-...",
+      "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.5/Qiongtu-v0.5.ipa",
+      "size": 25336258
     },
     {
-      "name": "RXTikTok",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "raulsaeed",
-      "subtitle": "开源增强版 TikTok（去广告 / 无水印下载 / 切区 / 隐藏元素）",
-      "localizedDescription": "功能丰富的 iOS TikTok 增强客户端（RXTikTok），支持无水印视频与动态下载、去广告、自由切换地区、自定义 Feed 过滤规则、后台画中画与倍速、自定义界面与 Liquid Glass 风格。",
-      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.zhiliaoapp.musically.png",
-      "category": "social",
+      "name": "zhihu-minus-minus",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端",
+      "localizedDescription": "知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.huamurui.ZhihuMinusMinus.png",
+      "category": "other",
       "versions": [
         {
-          "version": "48.0.0",
-          "date": "2026-12-02T09:39:42Z",
-          "localizedDescription": "[2.1.1]\n# RXTikTok v2.1.1 RELEASE\n\n## ADDED\n\n- **Auto Story Downloads** — Auto-save watched or loaded stories locally.\n- **Story Browsing & Export** — Browse by creator in grid/list view, filter/delete, and save photo stories & videos with sound.\n- **Story Player & Save Queue** — Pinch/double-tap zoom, top-bar actions, inbox shortcut, and automatic/manual retry queue.\n- **Custom Rules** — Hide feed videos matching all/any conditions (likes, views, age, country, caption, sound, etc.), excluding DMs, stories, and your own profile.\n- **Feed Layout** — Immediately hide Likes, Comments, Share, Favorites, Avatar, Music, Username, Caption, Audio Title, Tako, and top bar items.\n- **Remove Feed Tabs** — Hide top feed tabs from the bar and swipe order (For you, Following, Explore, Shop, etc...).\n- **Liquid Glass (iOS 26)** — Glass styling for the Tab Bar (floating pill, compact on scroll, pill-first animation, hide labels), buttons, menus, feed controls, sheets, dialogs, modals, popovers, toasts, notices, in-app pushes, feed/recommend/compact cards, stories, studio, shop cards, live prompts, and surveys.\n- **Hide Tab Bar Tabs** — Hide Home, Friends/Discover, Inbox, or Profile tabs.\n- **Custom Fonts & Font Library (Interface)** — Import `.ttf`/`.otf`/`.ttc` fonts.\n- **Accent Color** — Override TikTok's brand red and color unseen story rings.\n- **Custom Comment Voice Notes** — Force voice notes in all regions and post audio/video files as custom voice comments.\n- **Inbox Mark All as Read**\n- **Feed Filters & Removed Posts** — Filter by date, duration, blocklists, popularity, country, photo...",
-          "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/2.1.1/RXTikTok-v2.1.1_48.0.0.ipa",
-          "size": 530370636,
-          "buildVersion": "480032",
-          "marketingVersion": "48.0.0 (2.1.1)",
-          "minOSVersion": "15.0",
-          "sha256": "1713a9bcbc13d5d6674dcb0b5aa9e165f1bd0f6fa0fcd6e09b72cbade3c8f302"
+          "version": "0.10.3",
+          "date": "2026-12-16T15:01:43Z",
+          "localizedDescription": "✨ 新增\n\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\n\n🔧 优化与修复\n\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\n- 补充 iOS 点击首页标签刷新时的触感反馈。\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\n- 修复话题「精华」和「等待回答」列表加载异常。\n- 修复 Android 打开知乎网页版时可能出现的闪退。\n- 更新部分依赖及 README，补充更多界面截图。\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\n\n❤️ 感谢贡献\n\n感谢 @hhh2210、@NobetaSena 的贡献！\n\n完整更新记录：v0.10.2...v0.10.3\n\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "sha256": "8315aa449f9412fc38cfc49851e5d87963dfca7787908301a031b2eb9ca73160"
         },
         {
-          "version": "47.4.0",
-          "date": "2026-10-27T16:32:12Z",
-          "localizedDescription": "[2.0.4]\nRXTikTok v2.0.4\n\nADDED:\n[NEW] Bypass Russia Ban 🇷🇺 2.0\n(without VPN, Select “Belarus” region)\n- Customizable Download Menu\n(Hide/Reorder Options)\n- Custom Photo Default Download Action\n- Custom Video Default Download Action\n- Quick Download Actions (Hold for Menu)\n- Custom Share Panel (Native-Style Options)\n(downloads, links, post information, playback)\n- Opt-In RXTikTok .IPA Update Checker\n(toggle in “Other Settings” to be notified)\n- Auto-Fetch New Localization\n(select a Language to pull latest translations)\n- Manually Mark Stories as Seen\n- Mark Stories as Viewed Locally\n- Expanded Profile Information\n(Region/Counts/Dates)\n- Profile Background Support\n- Call Confirmation\n- Hide Call Button in Chats\n- Hide Favorites Star in Chats\n- Chat Streak Information\n- Exact \"Last Seen\" Time\n- Keep Deleted Messages\n- Deleted Message Indicators\n- Hold to Download Comment Photos\n- Hold to Download Comment Sticker\n- Download Live Photos from Comments\n- Enhanced AD-Block Filtering\n(Following/DMs/Profiles)\n- Block Location Ads\n- Block Movie Ads\n- Block Specific TikTok Sounds\n- Download Haptic Feedback\n\nFIXED:\n- Story Photo/Video Downloads\n(Correct Media Detection, HD Private Videos)\n- Download Button Disappearing\n- Downloaded Sticker Playback Speed\n- Clear Display Button Showing Incorrect State\n- Custom Voice Note Uploading\n- Mark Seen on Reply\n- Group Chat Eye Button\n(Crashes/Interaction)\n- Always Open Safari\n- 60s Auto Clear History\n- Accurate Upload Region Flags\n\nCHANGED:\n- Automatic Custom Voice Notes\n(Duration/Conversion/Uploading/Playback)\n- Upload Region Flag\n(Tappable Country N...",
-          "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/2.0.4/RXTikTok-v2.0.4_47.4.0.ipa",
-          "size": 494376499,
-          "buildVersion": "474032",
-          "marketingVersion": "47.4.0 (2.0.4)",
-          "minOSVersion": "15.0",
-          "sha256": "0be91ee97b72155fa0d465d7c4fb57dc46e1b32ca37106d4e0ae624de535a7a9"
+          "version": "0.10.2",
+          "date": "2026-12-15T06:32:09Z",
+          "localizedDescription": "### What's Changed\n\n* fix: 点赞按钮接入已有震动反馈 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/234\n* fix: Android 上内容操作栏改为不透明，悬浮栏里的赞同胶囊去掉中性灰底 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/214\n* fix: 收起问题描述后让下方内容留在原处，避免整页空白 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/215\n* fix: 用户主页简介按 HTML 显示可见文本，不再出现 <br/> by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/241\n* fix: 段落评论数以段落评论接口为准，并修正段落评论分页参数 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/242\n* fix: 收藏夹显示修正：已收藏状态、按钮顺序与私密标记 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/240\n* feat: 本地过滤可扩展到所有内容列表 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/239\n* feat(layout): 双栏支持展开阅读、列表当前项高亮与水平安全区适配 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/249\n* iOS 首页接入原生导航栏与原位搜索，退出时保留阅读位置 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/247\n* feat: 支持用户头像、主页 banner 及多处详情页图片查看大图与保存 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/253\n* feat(rich-content): 划线讨论 Sheet、跨段划线评论修复与 iOS 评论图标高清绘制 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/248\n* 改善 iOS 液态玻璃导航栏的进退场动画和系统返回体验(ios26+会有更多原生的交互反馈，duo 的适配应该也会好许多，好吧 ipad 首页有点怪x) by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/246\n* fix: 设置里把首页顶部分区和底部导航栏分开列出并加说明 by @hhh2210 in https://github.com/huamurui/zhihu-minus-minus/pull/251\n* 修复 Android 回答详情惯性滚动时横纵滑动切换不灵敏的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/257\n\n### New Contributors\n* @hhh2210 made...",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+          "size": 14945592,
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "sha256": "a9181e80bddff3a8f0cd2ac384ef25e6e8e2634fab6a86416fc075881f4cf777"
         },
         {
-          "version": "43.9.0",
-          "date": "2026-03-08T00:04:11Z",
-          "localizedDescription": "[1.6.6]\nRXTikTok v1.6.6\n\nADDED:\n[NEW] Bypass Russia Ban 🇷🇺 (without VPN)\n- Block More Types of ADs/Content\n  · MovieTok\n  · AI Generated Content\n  · Appstore App Downloads\n- Save Your Drafts/Posts Without Watermarks\n- Download Live Photos as Videos\n- Download Stickers\n- Remove Sticker Recommendations\n- Confirmation for Quick Sharing\n- Confirmation for Quick Reposting\n- Hide RX Elements in Screenshots\n- Upload Custom Voice Messages\n- Remove Report Flag in DMs\n\nFIXED:\n- “Hide ADs”\n- Story Videos Crashing\n- Photo Quality Downloads\n- Photo Comments Not Saving\n- Importing Configurations\n- Some Feature Descriptions Cut Early\n- Fake Verification Badge\n- “Hide Play/Pause Button” Black Stories\n- Some Broken Strings\n\nCHANGED:\n- Profile Picture Saving Layout\n- Refactored Filtering Settings\n· New submenu in “Feed Settings”\n\nREMOVED:\n- Enable HD Uploads\n- Comment Location Flags\n(these 2 features were either partially or entirely broken)",
-          "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/1.6.6/RXTikTok-v1.6.6_43.9.0.2.ipa",
-          "size": 361528379,
-          "buildVersion": "439042",
-          "marketingVersion": "43.9.0 (1.6.6)",
-          "minOSVersion": "14.0",
-          "sha256": "8db5258b016869bc515915f731780eece9b66ecb12530d204834e2e381f08369"
+          "version": "0.10.1",
+          "date": "2026-11-25T07:00:41Z",
+          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\n\n### What's Changed\n\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\n\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669"
         },
         {
-          "version": "42.7.0",
-          "date": "2025-12-22T07:29:25Z",
-          "localizedDescription": "[1.5.4]\nRXTikTok 1.5.4 RELEASE:\n\nADDED:\n- Anonymous Activity Status (read the alert prior to reporting an issue!)\n- Bypass Follow Count Search Bar Limit of 5k\n- English Strings Completely Rewritten\n- Remove Shop Videos\n- Play in Native Player\n- Download DM Media\n- Disable Double-Tap on Feed\n- Disable Double-Tap on Stories\n- Toggle to Show “Auto-Scroll” in Unsupported Regions\n- Account Region Info in “Video Info”\n- Remove “Find Similar” Button when Pausing a Video\n- Remove “Tako AI” Button above Users’ Profile Pictures\n- Story Like Confirmation\nFIXED:\n- “Always Open in Safari” Re-Added\n- Importing Settings\n- Follow Confirmation in Profiles\n- Tab Bar Labels Toggle\n- Confirmations for Actions\n- Channel Link in Credits\nCHANGED:\n- Full Country Names shown on “Video Info”\n- More JB Detection Changes\nREMOVED:\n- Comment Redesign \n- Comment Mass Reply Unfold",
-          "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/1.5.4/RXTiktok-v1.5.4_42.7.0.ipa",
-          "size": 338937848,
-          "buildVersion": "427026",
-          "marketingVersion": "42.7.0 (1.5.4)",
-          "minOSVersion": "13.0",
-          "sha256": "f8ff0a7bb3a138d14374f5f224fff579e3c261148c730755f6193be43a63b229"
+          "version": "0.10.0",
+          "date": "2026-11-21T03:09:18Z",
+          "localizedDescription": "### What's Changed\n\n* 下拉刷新不清空已加载列表内容 by @duofuwang in https://github.com/huamurui/zhihu-minus-minus/pull/193\n* fix: 个人主页分页拼接时按 id 去重 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/198\n* 完善划线评论、选区操作与富文本阅读 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/200\n* 稳定折叠回答卡片的滚动位置，直接展示同题问题详情 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/201\n* fix: 预览列表模式下点回答卡片不发起标题过渡 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/202\n* 为「我的」页添加随滚动收起的头像和模糊封面 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/205\n* fix: 展开问题描述时不再闪出灰色占位条 by @NobetaSena in https://github.com/huamurui/zhihu-minus-minus/pull/203\n* 修复 Android 下拉刷新手势，调整 iOS 为 42 个等距齿位 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/206\n* 改善 iOS 双栏弹窗，支持知乎扫码登录和无图模式 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/207\n* 长图文正文分批渲染，优先显示首屏 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/208\n* 让「我的」页头像随滚动融入灵动岛和相机挖孔 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/210\n\n### New Contributors\n* @duofuwang made their first contribution in https://github.com/huamurui/zhihu-minus-minus/pull/193\n\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.9.10...v0.10.0",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.0/zhihu-minus-minus-v0.10.0-unsigned.ipa",
+          "size": 14901422,
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "sha256": "d7868dacd0652b4294b662b644af94d75957a034e1560b7c064c15759b2e21ee"
         },
         {
-          "version": "41.1.0",
-          "date": "2025-08-17T22:04:22Z",
-          "localizedDescription": "[1.4.5]\nCHANGELOG ↓\nADDED:\n- HD Private Video Downloading (must be following user, obviously)\n- Anonymous Profile Viewing\n- Save Your RX Config to the Keychain\n- Disable Story Photo Auto-Advance\n- Story Video Looping\n- Remove TikTok Referral ADs\n- Mark As Read Upon Reply\n- Disable Screenshot & Screen Recording Detection in DMs\n- Instant RX Language Change (full restart still required for complete translation)\n- Code Optimization\n\nFIXED:\n- Liking Posts, DM Requests, Reposting\n- Photo Downloading\n- “Saved” Banner Dismissing\n- Offline Video Downloading\n- Profile Picture Downloading\n- USA Region (just added back to selection list, unsure if it works)\n- Offline Videos Slider (now counts properly)\n\nCHANGED:\n- Settings Style Re-Format\n\nREMOVED:\n- Creator Profile Pull (broken)\n- Extended Bio Character Limit (now server-sided)",
-          "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/1.4.5/TikTok-v41.1.0-RX-v1.4.5.ipa",
-          "size": 316025922,
-          "buildVersion": "411030",
-          "marketingVersion": "41.1.0 (1.4.5)",
-          "minOSVersion": "14.0",
-          "sha256": "b011a5fd2b43fdb6e6057bb0b2d19f22a2754a1098bf34ae66f594a9f9943c30"
+          "version": "0.9.10",
+          "date": "2026-11-06T14:01:41Z",
+          "localizedDescription": "### What's Changed\n* 统一首页导航与内容操作栏外观 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/187\n* 调整 Android 页面进入和返回转场 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/186\n* 优化文章与想法详情首屏和操作栏 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/188\n\n<img height=\"500\" alt=\"telegram-cloud-photo-size-5-6296309837490493137-w\" src=\"https://github.com/user-attachments/assets/bbed6e50-bf62-4205-a4ef-65cc71fd9174\" />\n\n<img height=\"500\" alt=\"telegram-cloud-photo-size-5-6298716015608665964-w\" src=\"https://github.com/user-attachments/assets/99226fd4-0af5-47a7-b3aa-5aae9ac0b929\" />\n\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.9.9...v0.9.10",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.9.10/zhihu-minus-minus-v0.9.10-unsigned.ipa",
+          "size": 14833319,
+          "buildVersion": "1",
+          "minOSVersion": "16.4",
+          "sha256": "8884c6f5913715d16b240241fb3ef33ad5d9b51cefaed689a755f332b43910c8"
         }
       ],
-      "tintColor": "FE2C55",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5048.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5049.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5050.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5051.PNG"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5048.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5049.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5050.PNG",
-        "https://raw.githubusercontent.com/RXTikTok/rxtiktok.github.io/main/screenshots/IMG_5051.PNG"
-      ],
+      "tintColor": "0A84FF",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSAppleMusicUsageDescription": "To select sound from your library, allow us to access your Apple Music.",
-          "NSBluetoothAlwaysUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
-          "NSBluetoothPeripheralUsageDescription": "This will allow \"TikTok\" to find and connect to Bluetooth accessories. This app may also use Bluetooth to connect with nearby devices.",
-          "NSCalendarsUsageDescription": "Add events to your device calendar to get reminders when events start.",
-          "NSCameraUsageDescription": "You'll be able to record video.",
-          "NSContactsUsageDescription": "Sync your contacts to easily find people you know on TikTok. Your contacts will only be used to help you connect with friends.",
-          "NSFaceIDUsageDescription": "We'll use this to unlock features that require added security.",
-          "NSLocalNetworkUsageDescription": "The TikTok app will be able to discover and connect with devices that have the TikTok app installed for camera and screen sharing.",
-          "NSLocationWhenInUseUsageDescription": "If location services are enabled, TikTok will collect, store and use your device's approximate location to improve your experience.",
-          "NSMicrophoneUsageDescription": "To record audio, allow us to access your Microphone.",
-          "NSPhotoLibraryAddUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
-          "NSPhotoLibraryUsageDescription": "To upload from or download to your device, allow access to your photos in your phone settings.",
-          "NSUserTrackingUsageDescription": "This allows TikTok to provide you with a better ads experience."
+          "NSCameraUsageDescription": "Allow app to access your camera",
+          "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+          "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+          "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+          "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
         }
       },
-      "version": "48.0.0",
-      "versionDate": "2026-12-02T09:39:42Z",
-      "versionDescription": "[2.1.1]\n# RXTikTok v2.1.1 RELEASE\n\n## ADDED\n\n- **Auto Story Downloads** — Auto-save watched or loaded stories locally.\n- **Story Browsing & Export** — Browse by creator in grid/list view, filter/delete, and save photo stories & videos with sound.\n- **Story Player & Save Queue** — Pinch/double-tap zoom, top-bar actions, inbox shortcut, and automatic/manual retry queue.\n- **Custom Rules** — Hide feed videos matching all/any conditions (likes, views, age, country, caption, sound, etc.), excluding DMs, stories, and your own profile.\n- **Feed Layout** — Immediately hide Likes, Comments, Share, Favorites, Avatar, Music, Username, Caption, Audio Title, Tako, and top bar items.\n- **Remove Feed Tabs** — Hide top feed tabs from the bar and swipe order (For you, Following, Explore, Shop, etc...).\n- **Liquid Glass (iOS 26)** — Glass styling for the Tab Bar (floating pill, compact on scroll, pill-first animation, hide labels), buttons, menus, feed controls, sheets, dialogs, modals, popovers, toasts, notices, in-app pushes, feed/recommend/compact cards, stories, studio, shop cards, live prompts, and surveys.\n- **Hide Tab Bar Tabs** — Hide Home, Friends/Discover, Inbox, or Profile tabs.\n- **Custom Fonts & Font Library (Interface)** — Import `.ttf`/`.otf`/`.ttc` fonts.\n- **Accent Color** — Override TikTok's brand red and color unseen story rings.\n- **Custom Comment Voice Notes** — Force voice notes in all regions and post audio/video files as custom voice comments.\n- **Inbox Mark All as Read**\n- **Feed Filters & Removed Posts** — Filter by date, duration, blocklists, popularity, country, photo...",
-      "downloadURL": "https://github.com/RXTikTok/rxtiktok.github.io/releases/download/2.1.1/RXTikTok-v2.1.1_48.0.0.ipa",
-      "size": 530370636
+      "version": "0.10.3",
+      "versionDate": "2026-12-16T15:01:43Z",
+      "versionDescription": "✨ 新增\n\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\n\n🔧 优化与修复\n\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\n- 补充 iOS 点击首页标签刷新时的触感反馈。\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\n- 修复话题「精华」和「等待回答」列表加载异常。\n- 修复 Android 打开知乎网页版时可能出现的闪退。\n- 更新部分依赖及 README，补充更多界面截图。\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\n\n❤️ 感谢贡献\n\n感谢 @hhh2210、@NobetaSena 的贡献！\n\n完整更新记录：v0.10.2...v0.10.3\n\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "size": 15361147
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "subtitle": "GitHub release from mengangs/Cloudn",
+      "localizedDescription": "GitHub release from mengangs/Cloudn",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/com.mengangs.Cloudn.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-11-14T07:41:19Z",
+          "localizedDescription": "# Cloudn 1.4.2\n\n这一版新增 SideStore / AltStore 侧载软件源支持，修复 Instagram 网页登录点「完成」卡住的问题，并带来多项稳定性、解析与性能优化。\n\n## 新增与改进\n\n- **SideStore / AltStore 软件源**：新增 [altstore.json](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) 订阅源并在发版时自动更新；在「设置 › 更新 › 添加侧载软件源」中可一键添加到 SideStore / AltStore 或复制源地址。\n- **Instagram 网页登录修复**：支持从 `sessionid` 提取用户 ID 并补全 `ds_user_id`，实时合并页面 `document.cookie`，放宽非登录页重定向时的校验误判，并在未检测到登录态或校验失败时弹出明确提示。\n- **并发与稳定性优化**：加强下载与解析任务防重入保护、完善各网盘/视频解析器与分享扩展边界处理，提升列表滚动、实时活动与无障碍体验。\n\n## 安装\n\n推荐通过 SideStore / AltStore 订阅本仓库软件源直接接收更新；也可下载下方附件里的 `Cloudn-v1.4.2.ipa` 自行签名后安装（需要 iOS 17 及以上）。",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "buildVersion": "15",
+          "minOSVersion": "17.0",
+          "sha256": "469881a2ebc827a2eaead2bdde9adaee469d4c34aec6e7b0028ca0925c008885"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-10-24T03:52:30Z",
+          "localizedDescription": "# Cloudn 1.4.1\n\n这一版提升解析速度，并让网页嗅探更快找到视频。\n\n## 解析更快\n\n- **抖音**：网页验证与分享页两条路线同时进行，谁先拿到结果用谁。以前要等网页验证失败（最长 40 秒）才换分享页。\n- **抖音、Facebook、小黑盒、快手主页**：输入框认出这类链接时提前做好准备，点「解析」后少等一次启动。\n- **哔哩哔哩**：登录后字幕与视频流同时获取；抖音探测画质改为同时进行。\n- **重复解析秒开**：10 分钟内再次解析同一链接（从「最近」点开、返回再进）直接用上次的结果。解析失败不保留，登录或切换账号后会重新解析。\n\n## 网页嗅探\n\n- 打开网页的同时检查页面源码，源码里直接写着的视频、音频地址不用等播放就先列出来；找不到时和以前一样，播放后自动抓取。\n\n## 诊断\n\n- 诊断日志会记录每次解析各步骤的用时（只记平台和秒数，不记链接）。遇到解析慢，可在「设置」导出日志反馈。\n\n## 安装\n\n下载下方附件里的 `Cloudn-v1.4.1.ipa`，自行签名后安装（需要 iOS 17 及以上）；已安装的用户可在「设置 › 检查更新」里获取。",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.1/Cloudn-v1.4.1.ipa",
+          "size": 8979537,
+          "buildVersion": "14",
+          "minOSVersion": "17.0",
+          "sha256": "e86aefcfc9868bbd997c4cfc018ab98e51644ab91b371e0dab60cdc5abcc84f0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-10-24T03:00:25Z",
+          "localizedDescription": "# Cloudn 1.4.0\n\n这一版主要打磨界面和使用体验，解析、下载、登录的功能本身没有变化。\n\n## 新增\n\n- **iPad 侧栏**（iOS 18 及以上）：三个标签页可以展开成侧栏；iPhone 与 iOS 17 保持原样。\n- **拖放**：把链接、文字或 .torrent 文件拖进 Cloudn 即可解析，多个链接走批量解析。\n- **保存更直接**：下载完成的任务行尾直接是「保存」（图片、视频存相册，其他文件存到「文件」）；预览页顶栏加「保存到相册」。\n- **转存时新建文件夹**：选保存位置时右上角可以直接新建文件夹（平台支持时）。\n- **失败筛选**：下载页有失败任务时多一个「失败」筛选。\n\n## 改进\n\n- **首次使用**：解析页空状态加使用引导，输入框旁加粘贴按钮，一键粘贴并解析；「我的」页说明不登录也能用、登录后能多做什么。\n- **直链失效自动换链**：HTTP 403 / 404 / 410 / 412 这类直链失效的任务，点重试会重新获取直链再继续；网络错误仍按原地址重试。\n- **出错时给出下一步**：视频需要登录时首选「去登录」；分享已失效时给「复制链接」「用浏览器打开」；未登录不能下载的网盘主按钮改为「登录后下载」，点按就地登录；GitHub 需要 Token 时直接给填写入口。\n- **网页嗅探**：结果里最长的一条标「推荐」，每行可直接下载并显示进度，面板不再自动收起；录制按钮撑满整行。\n- **批量解析**：顶部加总进度条，失败条目可改用网页嗅探，完成后可直接去下载页。\n- **分享扩展**：修复从其他应用分享到 Cloudn 时一闪白页、不跳转的问题；跳不过去时自动复制链接并给「打开 Cloudn」。\n- **实时活动**：点锁屏或灵动岛直接打开下载页；显示剩余时间；进度颜色跟随主题色。\n- **轻提示**不再盖住页面底部的主按钮。\n- **触感**：解析成功、分享打开、任务下完时有轻微震动反馈；开启「减弱动态效果」后按钮不再缩放。\n\n## 显示与无障碍\n\n- 最大辅助字号下，操作条、提示卡、下载卡片、容量条、设置项改为上下排列，不再挤压或截断。\n- iPad 上各页内容收窄到适合阅读的宽度并居中。\n- 提高选择圆圈、进度条底轨、暂停进度和浅色主题色的对比度（如赭石在浅色下自动压暗）；系统弹窗按钮跟随主题色。\n- 小按钮、文字按钮、筛选胶囊的点按区域补到 44pt；图集格子、保存按钮支持读屏直接操作。\n- 数字统一用系统字体与等宽数字，等宽字体只用于链接、提取码等；文案统一为「加入下载 / 保存到相册 / 保存到「文件」/ 转存」。\n\n## 安装\n\n下载下方附件里的 `Cloudn-v1.4.0.ipa`，自行签名后安装（需要 iOS 17 及以上）；已安装的用户可在「设置 › 检查更新」里获取。",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.0/Cloudn-v1.4.0.ipa",
+          "size": 8947906,
+          "buildVersion": "13",
+          "minOSVersion": "17.0",
+          "sha256": "69412cee999a9051c7c55559d6729b1a81b89ee6128cd8df0a20b197ce738b47"
+        },
+        {
+          "version": "1.3.3",
+          "date": "2026-10-22T23:43:54Z",
+          "localizedDescription": "# Cloudn 1.3.3\n\n## 修复\n\n- **115 网盘上传失败（「获取 115 上传凭证失败」）**：115 调整了上传凭证接口的字段名，已适配。\n\n## 安装\n\n下载下方附件里的 `Cloudn-v1.3.3.ipa`，自行签名后安装（需要 iOS 17 及以上）；已安装的用户可在「设置 › 检查更新」里获取。",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.3.3/Cloudn-v1.3.3.ipa",
+          "size": 8749344,
+          "buildVersion": "12",
+          "minOSVersion": "17.0",
+          "sha256": "2d651a350f9b19a2fcc13f6d4dd92acf20ee20c331a6ee4bc98039ae71c73e68"
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-10-22T14:47:30Z",
+          "localizedDescription": "# Cloudn 1.3.2\n\n## 改进\n\n- **视频播放顶栏浮在画面上**：不再把画面往下挤；轻点画面和系统播放控件一起显示 / 隐藏，播放中 3 秒后自动隐藏，横屏时画面铺满。\n- **网盘文件点开就能预览**：「我的网盘」里点视频、音频、图片直接在线播放 / 查看，文本在线阅读，PDF、Word、Excel、PPT 等文档载入后用系统预览打开；右侧的下载键照常下载，长按菜单也有「预览」「下载」。分享里的文档也新增「预览」。\n  - MKV、AVI 等系统播放器放不了的视频、压缩包等仍然直接下载。\n\n## 安装\n\n下载下方附件里的 `Cloudn-v1.3.2.ipa`，自行签名后安装（需要 iOS 17 及以上）；已安装的用户可在「设置 › 检查更新」里获取。",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.3.2/Cloudn-v1.3.2.ipa",
+          "size": 8748940,
+          "buildVersion": "11",
+          "minOSVersion": "17.0",
+          "sha256": "759134d03ff4649e69e25f361ee1fef1782df82f1c58351d25ada4f9e9d9a136"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把下载的图片和视频保存到相册"
+        }
+      },
+      "version": "1.4.2",
+      "versionDate": "2026-11-14T07:41:19Z",
+      "versionDescription": "# Cloudn 1.4.2\n\n这一版新增 SideStore / AltStore 侧载软件源支持，修复 Instagram 网页登录点「完成」卡住的问题，并带来多项稳定性、解析与性能优化。\n\n## 新增与改进\n\n- **SideStore / AltStore 软件源**：新增 [altstore.json](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) 订阅源并在发版时自动更新；在「设置 › 更新 › 添加侧载软件源」中可一键添加到 SideStore / AltStore 或复制源地址。\n- **Instagram 网页登录修复**：支持从 `sessionid` 提取用户 ID 并补全 `ds_user_id`，实时合并页面 `document.cookie`，放宽非登录页重定向时的校验误判，并在未检测到登录态或校验失败时弹出明确提示。\n- **并发与稳定性优化**：加强下载与解析任务防重入保护、完善各网盘/视频解析器与分享扩展边界处理，提升列表滚动、实时活动与无障碍体验。\n\n## 安装\n\n推荐通过 SideStore / AltStore 订阅本仓库软件源直接接收更新；也可下载下方附件里的 `Cloudn-v1.4.2.ipa` 自行签名后安装（需要 iOS 17 及以上）。",
+      "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+      "size": 9034290
+    },
+    {
+      "name": "Coda",
+      "bundleIdentifier": "wow.caicai.coda",
+      "developerName": "Wow-CaiCai",
+      "subtitle": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+      "localizedDescription": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+      "iconURL": "https://kivisolipse.github.io/kvsource/icons/wow.caicai.coda.png",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "localizedDescription": "### 新增\n\n- 登录窗口支持「短信验证码」与「网页登录」。\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\n\n### 改进\n\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\n\n### 修复\n\n- 修复 Mac 切换输出设备问题。\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "buildVersion": "102",
+          "minOSVersion": "16.0",
+          "sha256": "282a00b780a00fc96f3bc8834e0fec045cfd2f2b17370986bbbda979529ddcc5"
+        },
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T19:46:02Z",
+          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名；旧版本下载的歌曲会自动移入。\n\n### 改进\n\n- Mac 与 iOS 统一为同一套播放引擎（改编自 MeloX 的双轨播放引擎）：播放、拖动进度、缓冲、边播边缓存与失败换源在两端行为一致；Mac 保留输出设备选择与频谱可视化。\n- 重构播放链路：已下载和已缓存的歌曲优先从本地播放，其余同时向音源查询，有结果达到期望音质时立即播放；某个音源连不上或放不出声时从当前位置换下一个，只有全部失败才跳到下一首。\n- 自定义音源的查询结果在播放、预取、音源优选与下载之间共享，不再重复请求；从期望音质开始逐档降档，直到找到可播放的音质。\n- 按文件头与平均码率核对实际音质：标称音质与实际不符时以红字标出，「最佳音源」按实际音质排序；账号无权播放某档音质时标明原因。\n- 统一音质名称：标准、较高、极高、无损、Hi-Res、母带、全景声、高清臻音，同一档音质在所有界面只用一个名称。\n- 下载音源选择、播放页与 Mac 底部播放栏的音源优选统一为同一套界面与查询逻辑；设置中的播放选项集中到同一个分区。\n- Mac 的歌曲缓存与 iOS 统一：设置 ›「存储空间」可开关歌曲缓存并选择自动或固定上限。\n- 切换 Wi-Fi 与蜂窝网络后，下一首按新网络的期望音质重新预取，当前歌曲不中断。\n- 调整首页精选卡片、设置页、长页面分区加载与切换动画等界面细节。\n- 提升流畅度并降低开销：iPad 首页...",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
+          "size": 11041413,
+          "buildVersion": "101",
+          "minOSVersion": "16.0",
+          "sha256": "ea71db29265c7294ffd6d330ccb73b178456be2bb7389ef75b252fa4e6acd598"
+        }
+      ],
+      "tintColor": "0A84FF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+        }
+      },
+      "version": "0.1.7",
+      "versionDate": "2026-12-14T03:56:52Z",
+      "versionDescription": "### 新增\n\n- 登录窗口支持「短信验证码」与「网页登录」。\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\n\n### 改进\n\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\n\n### 修复\n\n- 修复 Mac 切换输出设备问题。\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+      "size": 11253583
     }
   ],
   "news": [],

@@ -1,30 +1,36 @@
 {
-  "generatedAt": "2026-12-27T15:09:48Z",
-  "appCount": 4,
+  "generatedAt": "2026-12-27T15:25:00Z",
+  "appCount": 5,
   "origins": {
-    "azki.moye.MeloX": {
+    "com.example.piliplus": {
       "origin": "github",
-      "repo": "youshen2/MeloX",
-      "assetRegex": "MeloX-iOS-no-watch-unsigned\\.ipa$",
-      "repoUrl": "https://github.com/youshen2/MeloX"
+      "repo": "bggRGjQaUbCoE/PiliPlus",
+      "assetRegex": "PiliPlus_ios_.*\\+5726\\.ipa$",
+      "repoUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus"
     },
-    "com.amgiapp.AmgiApp": {
+    "com.taoo.xiutu": {
       "origin": "github",
-      "repo": "antigluten/amgi",
-      "assetRegex": "AmgiApp.*\\.ipa$",
-      "repoUrl": "https://github.com/antigluten/amgi"
+      "repo": "iam567/qiongtu",
+      "assetRegex": "Qiongtu-.*\\.ipa$",
+      "repoUrl": "https://github.com/iam567/qiongtu"
     },
-    "com.google.ios.youtube": {
+    "com.huamurui.ZhihuMinusMinus": {
       "origin": "github",
-      "repo": "itzzace/ytkace",
-      "assetRegex": "YTKACE_.*_YouTube_(?!iOS16).*\\.ipa$",
-      "repoUrl": "https://github.com/itzzace/ytkace"
+      "repo": "huamurui/zhihu-minus-minus",
+      "assetRegex": "zhihu-minus-minus-.*-unsigned\\.ipa$",
+      "repoUrl": "https://github.com/huamurui/zhihu-minus-minus"
     },
-    "com.zhiliaoapp.musically": {
+    "com.mengangs.Cloudn": {
       "origin": "github",
-      "repo": "RXTikTok/rxtiktok.github.io",
-      "assetRegex": "\\.ipa$",
-      "repoUrl": "https://github.com/RXTikTok/rxtiktok.github.io"
+      "repo": "mengangs/Cloudn",
+      "assetRegex": "Cloudn-.*\\.ipa$",
+      "repoUrl": "https://github.com/mengangs/Cloudn"
+    },
+    "wow.caicai.coda": {
+      "origin": "github",
+      "repo": "Wow-CaiCai/Coda",
+      "assetRegex": "Coda-iOS-.*\\.ipa$",
+      "repoUrl": "https://github.com/Wow-CaiCai/Coda"
     }
   },
   "warnings": []
