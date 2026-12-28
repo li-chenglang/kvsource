@@ -46,7 +46,7 @@
     "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
     "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
     "tv.danmaku.bilianime": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
-    "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+    "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
     "com.javdb6.com": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
     "com.zhangx16.WeBox": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa",
     "com.linkpass888.airbeep": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
@@ -1486,5 +1486,19 @@
       "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
       "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
     }
+  },
+  "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa": {
+    "bundle_identifier": "com.hghub.player",
+    "name": "HGhub",
+    "version": "0.0.12",
+    "build_version": "0.0.12",
+    "min_os_version": "15.0",
+    "size": 5904605,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {}
   }
 }

@@ -659,6 +659,16 @@
       "category": "other",
       "versions": [
         {
+          "version": "0.0.12",
+          "date": "2026-12-28T02:55:19Z",
+          "localizedDescription": "## 本次更新\n- 移动端播放按钮两侧新增快退、快进 5 秒。全屏拖动进度条被系统中断时，保留原播放位置。\n- iOS 退出播放时不再强制切回竖屏，横屏使用 iPad 时可保持原方向。\n- 插件中心显示实际安装数量，并提示有多少插件被当前内容范围隐藏。搜索结果不再重复显示来源名称。\n- 折叠侧栏后仍能通过读屏识别导航按钮。关闭代理设置后，键盘焦点回到入口按钮。\n- 修复过期 Cookie 占满存储条数上限，导致新登录会话无法保存的问题。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* feat(mobile): 在播放按钮两侧增加快退和快进 5 秒 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/165\n* fix(mobile): 全屏进度条拖动被系统取消时不再跳转 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/171\n* fix(a11y): 保留折叠侧栏的可访问名称与当前页状态 by @wendaining in https://github.com/Minireel/HGhub/pull/166\n* fix(settings): 关闭代理弹层后把焦点还给入口按钮 by @wendaining in https://github.com/Minireel/HGhub/pull/167\n* fix(search): 搜索结果不再重复显示来源名称 by @wendaining in https://github.com/Minireel/HGhub/pull/168\n* 修复插件中心已安装数量与内容范围提示 by @lujiayu666666 in https://github.com/Minireel/HGhub/pull/173\n* fix(ios): 退出播放时不再强制将横屏设备切回竖屏（#178） by @dadada98hu in https://github.com/Minireel/HGhub/pull/181\n* fix(hpp): 过期 Cookie 不再占满 3000 条上限 by @thejesh23 in https://github.com/Minireel/HGhub/pull/189\n\n## New Contributors\n* @Palind-Rome made their first contribution in https://github.com/Minireel/HGhub/pull/165\n* @lujiayu666666 made th...",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
+          "size": 5904605,
+          "buildVersion": "0.0.12",
+          "minOSVersion": "15.0",
+          "sha256": "bd0a8458a4bb0fcd7b471f0b515c898a74bef38e572a75ddcab1ecfdd18075d1"
+        },
+        {
           "version": "0.0.11",
           "date": "2026-12-14T10:22:32Z",
           "localizedDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
@@ -697,16 +707,6 @@
           "buildVersion": "0.0.8",
           "minOSVersion": "15.0",
           "sha256": "35f020b7d8d7da9ddf370d1e9ff0c88cf6dff0f700c7c6183b6ede6dcbfca1b6"
-        },
-        {
-          "version": "0.0.7",
-          "date": "2026-12-06T11:57:22Z",
-          "localizedDescription": "# HGhub v0.0.7\n\n本次更新加入内容源标签，让分类浏览和首页选源更方便；同时修复插件排序、分集名称显示及 Linux AppImage 播放组件缺失问题。\n\n## 新增与调整\n\n- **内容源标签**：在插件中心新建、重命名、删除标签，并为内容源添加或移除标签。分类页可按标签筛选来源，也可直接为当前来源设置标签；保留现有底栏和侧栏导航，不增加独立标签页。感谢 @hujingnb 的贡献（#109）。\n- **首页按标签快速选源**：在首页播放片源设置中，按标签选中当前可播放的来源，再手动调整。保存的是具体来源，后续修改标签不会自动改变首页播放范围。\n- **内容范围**：原“显示成人内容”调整为“内容范围”，提供“标准 / 完整”两个选项，保留已有选择。\n\n## 修复\n\n- 修复插件中心鼠标按住排序手柄后立即移动无法排序的问题；触屏保留长按拖动（#106，感谢 @hujingnb）。\n- Linux AppImage 打包 GStreamer 播放组件和扫描器，修复缺少媒体组件导致无法起播的问题（#107，感谢 @hujingnb）。\n- 选集按钮与播放标题优先显示插件提供的分集标签，改善特别篇等非纯数字分集的展示（#103）。\n- HPP：重复响应头按协议使用 `, ` 合并（#96，感谢 @divya0795）；`hexDecode` 拒绝带正负号的非法十六进制输入（#101）；`TextDecoder.decode` 正确处理视图的偏移和长度（#102，感谢 @nmnhut0208）。\n\n## 验证范围\n\n- 本次内容范围调整与新增标签功能已由维护者在 Windows 开发版中体验验收。\n- 贡献者报告 Linux 标签、分类浏览和首页偏好回归通过，AppImage 实际播放通过；移动端标签界面验证为浏览器视口模拟。\n- iOS、macOS 安装包尚未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.6...v0.0.7",
-          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.7/HGhub_0.0.7_ios.ipa",
-          "size": 5569561,
-          "buildVersion": "0.0.7",
-          "minOSVersion": "15.0",
-          "sha256": "16083b490bc4e323fdf8d9f53a965f6ad588318c208141b69600395bf826af5f"
         }
       ],
       "tintColor": "0A84FF",
@@ -714,11 +714,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.0.11",
-      "versionDate": "2026-12-14T10:22:32Z",
-      "versionDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
-      "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
-      "size": 5922618
+      "version": "0.0.12",
+      "versionDate": "2026-12-28T02:55:19Z",
+      "versionDescription": "## 本次更新\n- 移动端播放按钮两侧新增快退、快进 5 秒。全屏拖动进度条被系统中断时，保留原播放位置。\n- iOS 退出播放时不再强制切回竖屏，横屏使用 iPad 时可保持原方向。\n- 插件中心显示实际安装数量，并提示有多少插件被当前内容范围隐藏。搜索结果不再重复显示来源名称。\n- 折叠侧栏后仍能通过读屏识别导航按钮。关闭代理设置后，键盘焦点回到入口按钮。\n- 修复过期 Cookie 占满存储条数上限，导致新登录会话无法保存的问题。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n```bash\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n```\n\n## What's Changed\n* feat(mobile): 在播放按钮两侧增加快退和快进 5 秒 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/165\n* fix(mobile): 全屏进度条拖动被系统取消时不再跳转 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/171\n* fix(a11y): 保留折叠侧栏的可访问名称与当前页状态 by @wendaining in https://github.com/Minireel/HGhub/pull/166\n* fix(settings): 关闭代理弹层后把焦点还给入口按钮 by @wendaining in https://github.com/Minireel/HGhub/pull/167\n* fix(search): 搜索结果不再重复显示来源名称 by @wendaining in https://github.com/Minireel/HGhub/pull/168\n* 修复插件中心已安装数量与内容范围提示 by @lujiayu666666 in https://github.com/Minireel/HGhub/pull/173\n* fix(ios): 退出播放时不再强制将横屏设备切回竖屏（#178） by @dadada98hu in https://github.com/Minireel/HGhub/pull/181\n* fix(hpp): 过期 Cookie 不再占满 3000 条上限 by @thejesh23 in https://github.com/Minireel/HGhub/pull/189\n\n## New Contributors\n* @Palind-Rome made their first contribution in https://github.com/Minireel/HGhub/pull/165\n* @lujiayu666666 made th...",
+      "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
+      "size": 5904605
     },
     {
       "name": "javdb",
