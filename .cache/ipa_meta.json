@@ -47,7 +47,7 @@
     "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
     "tv.danmaku.bilianime": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
     "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
-    "com.javdb6.com": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.46/jdb_official_v1.9.46.2.ipa",
+    "com.javdb6.com": "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa",
     "com.zhangx16.WeBox": "https://github.com/zhangx16/WeBox-for-IOS/releases/download/v0.2.0/WeBox-0.2.0-unsigned.ipa",
     "com.linkpass888.airbeep": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa",
     "io.github.ccch1mneyyy.dshgo": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa"
@@ -1500,5 +1500,24 @@
       "AppIcon76x76"
     ],
     "privacy": {}
+  },
+  "https://github.com/bdvajstudio/javdb/releases/download/v1.9.47/jdb_official_v1.9.47.7.ipa": {
+    "bundle_identifier": "com.javdb6.com",
+    "name": "JavDB",
+    "version": "1.9.47",
+    "build_version": "1.9.47",
+    "min_os_version": "15.0",
+    "size": 14786667,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "\"JavDB\" Request to use camera permission during app usage",
+      "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
+      "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
+      "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
   }
 }
