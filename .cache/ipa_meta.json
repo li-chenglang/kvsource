@@ -43,7 +43,7 @@
     "wow.caicai.coda": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
     "com.ireloc.ios": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
     "com.openminis.app": "https://github.com/OpenMinis/OpenMinis/releases/download/ios-v1.17-beta-build30/Minis-1.17-30-basic-jit.ipa",
-    "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+    "cz.kolbi.wqfiles": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
     "app.local.iPadn": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
     "tv.danmaku.bilianime": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
     "com.hghub.player": "https://github.com/Minireel/HGhub/releases/download/v0.0.12/HGhub_0.0.12_ios.ipa",
@@ -1518,6 +1518,23 @@
       "NSFaceIDUsageDescription": "\"JavDB\" Request to use face id permission during app usage",
       "NSPhotoLibraryAddUsageDescription": "\"JavDB\" Request to save images and videos to your album",
       "NSPhotoLibraryUsageDescription": "\"JavDB\" Request to use album permission during app usage"
+    }
+  },
+  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa": {
+    "bundle_identifier": "cz.kolbi.wqfiles",
+    "name": "WQ Files",
+    "version": "0.9.95",
+    "build_version": "164",
+    "min_os_version": "15.0",
+    "size": 4448155,
+    "icon_names": [
+      "AppIcon",
+      "AppIcon60x60",
+      "AppIcon76x76"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "Wi-Fi Sharing lets browsers on your network open the folder you share.",
+      "NSPhotoLibraryUsageDescription": "WQ Files needs this to delete photos and videos from Photos when you choose Delete from Photos."
     }
   }
 }
