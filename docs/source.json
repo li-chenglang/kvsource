@@ -919,6 +919,16 @@
       "category": "other",
       "versions": [
         {
+          "version": "2.4.0",
+          "date": "2027-01-01T15:49:15Z",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动...",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "size": 173999024,
+          "buildVersion": "1",
+          "minOSVersion": "15.0",
+          "sha256": "9af8ba6ad3b3bcc06518284bb79c77df89b0d682aca324f92ebeac24f665529e"
+        },
+        {
           "version": "2.3.0",
           "date": "2026-12-22T17:28:23Z",
           "localizedDescription": "**手机与平板安装：**\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\n\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0-setup.exe)（72.0 MiB）· 便携版：[`dsh-go-windows-x64-2.3.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0.zip)（103.6 MiB）\n- macOS（macOS 13+，支持应用内 `.dmg` 更新）：Apple 芯片 [`dsh-go-macos-arm64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-arm64-2.3.0.dmg)（97.1 MiB）· Intel [`dsh-go-macos-x64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-x64-2.3.0.dmg)（102.9 MiB）\n- Linux x64（Ubuntu 22.04+）：[`dsh-go-linux-x64-2.3.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.AppImage)（98.4 MiB）· 压缩包 [`dsh-go-linux-x64-2.3.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.tar.gz)（107.3 MiB）\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n---\n\n**Mobile & Tablet:**\n- Android (rec...",
@@ -957,16 +967,6 @@
           "buildVersion": "1",
           "minOSVersion": "15.0",
           "sha256": "87e38759db0d1f38b4569ff0f4f95be75d945ef2d9c18bce0bea8a5076e2c309"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17T08:08:35Z",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明...",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416,
-          "buildVersion": "1",
-          "minOSVersion": "15.0",
-          "sha256": "3e3bd4ddb491e3fb009066e2f8dcdbc87aab82919cbc42f8d7eabb672f0b7fd9"
         }
       ],
       "tintColor": "0A84FF",
@@ -987,11 +987,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
         }
       },
-      "version": "2.3.0",
-      "versionDate": "2026-12-22T17:28:23Z",
-      "versionDescription": "**手机与平板安装：**\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\n\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0-setup.exe)（72.0 MiB）· 便携版：[`dsh-go-windows-x64-2.3.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0.zip)（103.6 MiB）\n- macOS（macOS 13+，支持应用内 `.dmg` 更新）：Apple 芯片 [`dsh-go-macos-arm64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-arm64-2.3.0.dmg)（97.1 MiB）· Intel [`dsh-go-macos-x64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-x64-2.3.0.dmg)（102.9 MiB）\n- Linux x64（Ubuntu 22.04+）：[`dsh-go-linux-x64-2.3.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.AppImage)（98.4 MiB）· 压缩包 [`dsh-go-linux-x64-2.3.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.tar.gz)（107.3 MiB）\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n---\n\n**Mobile & Tablet:**\n- Android (rec...",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-      "size": 171934776
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
+      "versionDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动...",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+      "size": 173999024
     }
   ],
   "news": [],
